@@ -5437,3 +5437,8 @@ date,station_id,name,type,psa,flag,value,neighbors,neighbor_value,note
 2026-11-27,481411,WIND RIVER,RAWS,RM08,hot,44.0,4,34.3,max temp much warmer than neighbors
 2026-11-27,ASOS-PUB,Pueblo Memorial(Aw),ASOS,RM27,cold,63.0,8,71.2,max temp much colder than neighbors
 2026-11-27,ASOS-RIL,Rifle/Garfield Rgnl,ASOS,RM14,cold,47.0,8,55.9,max temp much colder than neighbors
+2026-11-28,481411,WIND RIVER,RAWS,RM08,hot,37.0,4,27.8,max temp much warmer than neighbors
+2026-11-28,481903,ANDERSON RIDGE,RAWS,RM07,cold,31.0,3,40.0,max temp much colder than neighbors
+2026-11-28,ASOS-APA,Denver/Centennial,ASOS,RM12,rain_alone,10.02,8,0.04,rain no neighbor saw
+2026-11-28,ASOS-LND,Lander/Hunt Field,ASOS,RM08,hot,49.0,3,39.0,max temp much warmer than neighbors
+2026-11-28,ASOS-TQE,Tekamah,ASOS,RM26,missed,0.0,8,0.58,no rain while most neighbors got rain
