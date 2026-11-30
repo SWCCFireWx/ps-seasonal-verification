@@ -10473,9 +10473,13 @@ date,station_id,name,type,psa,flag,value,neighbors,neighbor_value,note
 2026-11-27,ASOS-2W6,Leonardtown,ASOS,EA24,bad_rain,57.6,0,,impossible rain total
 2026-11-27,ASOS-FSO,Highgate,ASOS,EA21,missed,0.0,6,0.52,no rain while most neighbors got rain
 2026-11-27,ASOS-GNA,Grand Marais,ASOS,EA03,cold,40.0,4,49.7,max temp much colder than neighbors
+2026-11-27,ASOS-MSV,Monticello,ASOS,EA23,cold,39.2,8,47.7,max temp much colder than neighbors
 2026-11-27,ASOS-SLK,Saranac Lake/Adiron,ASOS,EA20,hot,49.0,4,36.8,max temp much warmer than neighbors
 2026-11-27,ASOS-SWF,Newburgh/Stewart,ASOS,EA23,hot,77.0,8,52.4,max temp much warmer than neighbors
 2026-11-27,ASOS-UNU,Juneau,ASOS,EA05,rain_alone,4.32,8,0.03,rain no neighbor saw
 2026-11-28,119501,DIXON SPRINGS,RAWS,EA14,rain_alone,1.08,5,0.01,rain no neighbor saw
 2026-11-28,55522362,SAND ISLAND,RAWS,EA04,bad_rain,140.74,0,,impossible rain total
 2026-11-28,ASOS-2W6,Leonardtown,ASOS,EA24,bad_rain,57.6,0,,impossible rain total
+2026-11-29,ASOS-2W6,Leonardtown,ASOS,EA24,bad_rain,57.6,0,,impossible rain total
+2026-11-29,ASOS-MVN,Mount Vernon,ASOS,EA14,missed,0.0,8,0.64,no rain while most neighbors got rain
+2026-11-29,ASOS-UNU,Juneau,ASOS,EA05,rain_alone,1.45,4,0.0,rain no neighbor saw
