@@ -5438,8 +5438,14 @@ date,station_id,name,type,psa,flag,value,neighbors,neighbor_value,note
 2026-11-27,ASOS-PUB,Pueblo Memorial(Aw),ASOS,RM27,cold,63.0,8,71.2,max temp much colder than neighbors
 2026-11-27,ASOS-RIL,Rifle/Garfield Rgnl,ASOS,RM14,cold,47.0,8,55.9,max temp much colder than neighbors
 2026-11-28,481411,WIND RIVER,RAWS,RM08,hot,37.0,4,27.8,max temp much warmer than neighbors
-2026-11-28,ASOS-8V7,Springfield,ASOS,RM27,hot,66.2,6,58.0,max temp much warmer than neighbors
-2026-11-28,ASOS-GXY,Greeley/Weld (Awos),ASOS,RM25,cold,50.0,8,61.3,max temp much colder than neighbors
+2026-11-28,481903,ANDERSON RIDGE,RAWS,RM07,cold,31.0,3,40.0,max temp much colder than neighbors
+2026-11-28,ASOS-LND,Lander/Hunt Field,ASOS,RM08,hot,49.0,3,39.0,max temp much warmer than neighbors
 2026-11-28,ASOS-TQE,Tekamah,ASOS,RM26,missed,0.0,8,0.58,no rain while most neighbors got rain
-2026-11-29,ASOS-C08,Westcliffe,ASOS,RM22,hot,50.0,5,38.9,max temp much warmer than neighbors
-2026-11-29,ASOS-GUC,Gunnison Co. (Awos),ASOS,RM17,cold,35.0,5,48.5,max temp much colder than neighbors
+2026-11-29,145201,TALLGRASS PRAIRIE,RAWS,RM28,wet,1.8,7,0.33,far more rain than any neighbor
+2026-11-29,481411,WIND RIVER,RAWS,RM08,hot,45.0,4,25.7,max temp much warmer than neighbors
+2026-11-29,50407,DRY GULCH,RAWS,RM15,missed,0.0,8,0.69,no rain while most neighbors got rain
+2026-11-29,51608,HANGMAN,RAWS,RM11,missed,0.0,8,0.61,no rain while most neighbors got rain
+2026-11-29,53004,JONES HILL,RAWS,RM17,missed,0.0,8,0.88,no rain while most neighbors got rain
+2026-11-29,ASOS-LXV,Leadville/Lake Co.,ASOS,RM17,missed,0.0,8,0.96,no rain while most neighbors got rain
+2026-11-30,ASOS-COD,Cody Muni (Awos),ASOS,RM02,hot,47.0,3,35.4,max temp much warmer than neighbors
+2026-11-30,ASOS-GUC,Gunnison Co. (Awos),ASOS,RM17,cold,39.0,5,48.7,max temp much colder than neighbors

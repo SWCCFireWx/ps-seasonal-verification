@@ -2087,75 +2087,99 @@ issue_month,lead,valid_month,psa,forecast,obs_fires,obs_acres,normal_years,norma
 2026-06,4,2026-09,NW10,Above,8,11731,2016-2025,2;5;7;0;10;0;3;4;3;7,4.1,3.0,5.0,Above,0.057,0.976,Above,23912,2201,7850,Above,2,2.3,1.0,3.0,Normal,30,0,0.0,Below,0.25,4,Normal,Correct,final
 2026-06,4,2026-09,NW11,Above,0,0,2016-2025,0;1;1;1;1;0;3;0;3;1,1.1,1.0,1.0,Below,1.0,0.333,Below,994,223,676,Below,0,0.8,0.0,1.0,Normal,30,1,0.033,Normal,-0.5,4,Below,Opposite,final
 2026-06,4,2026-09,NW12,Above,1,119,2016-2025,0;4;0;3;2;1;4;1;8;1,2.4,1.0,3.0,Normal,0.909,0.308,Below,5990,469,2643,Below,0,1.6,1.0,1.0,Below,30,2,0.067,Normal,-0.75,4,Below,One category off,final
-2026-09,2,2026-10,NW01,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,provisional
-2026-09,2,2026-10,NW02,Normal,0,0,2016-2025,0;0;0;0;0;0;4;0;0;1,0.5,0.0,0.0,Normal,1.0,0.607,Normal,275,0,0,Normal,0,0.4,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,provisional
-2026-09,2,2026-10,NW03,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,provisional
-2026-09,2,2026-10,NW04,Normal,1,283,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,0.0,1.0,Normal,0,0,0,Above,1,0.0,0.0,0.0,Above,31,1,0.032,Normal,0.5,4,Above,Correct,provisional
-2026-09,2,2026-10,NW05,Normal,0,0,2016-2025,0;1;0;0;0;0;0;0;3;0,0.4,0.0,0.0,Normal,1.0,0.67,Normal,97,0,0,Normal,0,0.3,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,provisional
-2026-09,2,2026-10,NW06,Normal,0,0,2016-2025,0;1;1;0;1;0;0;0;1;1,0.5,0.0,1.0,Normal,1.0,0.607,Normal,1333,0,168,Normal,0,0.2,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,provisional
-2026-09,2,2026-10,NW07,Normal,0,0,2016-2025,0;0;1;0;0;0;0;0;0;0,0.1,0.0,0.0,Normal,1.0,0.905,Normal,52,0,0,Normal,0,0.1,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,provisional
-2026-09,2,2026-10,NW08,Normal,0,0,2016-2025,0;0;0;0;0;0;1;0;1;0,0.2,0.0,0.0,Normal,1.0,0.819,Normal,547,0,0,Normal,0,0.1,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,provisional
-2026-09,2,2026-10,NW09,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,provisional
-2026-09,2,2026-10,NW10,Normal,1,150,2016-2025,0;0;0;3;0;0;1;1;0;2,0.7,0.0,1.0,Normal,0.503,0.844,Normal,1033,0,150,Normal,0,0.3,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,provisional
-2026-09,2,2026-10,NW11,Normal,0,0,2016-2025,0;0;0;0;0;0;1;0;1;0,0.2,0.0,0.0,Normal,1.0,0.819,Normal,67,0,0,Normal,0,0.1,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,provisional
-2026-09,2,2026-10,NW12,Normal,0,0,2016-2025,0;1;1;0;1;0;0;0;0;0,0.3,0.0,0.0,Normal,1.0,0.741,Normal,438,0,0,Normal,0,0.3,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,provisional
-2026-08,3,2026-10,NW01,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,provisional
-2026-08,3,2026-10,NW02,Normal,0,0,2016-2025,0;0;0;0;0;0;4;0;0;1,0.5,0.0,0.0,Normal,1.0,0.607,Normal,275,0,0,Normal,0,0.4,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,provisional
-2026-08,3,2026-10,NW03,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,provisional
-2026-08,3,2026-10,NW04,Normal,1,283,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,0.0,1.0,Normal,0,0,0,Above,1,0.0,0.0,0.0,Above,31,1,0.032,Normal,0.5,4,Above,Correct,provisional
-2026-08,3,2026-10,NW05,Normal,0,0,2016-2025,0;1;0;0;0;0;0;0;3;0,0.4,0.0,0.0,Normal,1.0,0.67,Normal,97,0,0,Normal,0,0.3,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,provisional
-2026-08,3,2026-10,NW06,Normal,0,0,2016-2025,0;1;1;0;1;0;0;0;1;1,0.5,0.0,1.0,Normal,1.0,0.607,Normal,1333,0,168,Normal,0,0.2,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,provisional
-2026-08,3,2026-10,NW07,Normal,0,0,2016-2025,0;0;1;0;0;0;0;0;0;0,0.1,0.0,0.0,Normal,1.0,0.905,Normal,52,0,0,Normal,0,0.1,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,provisional
-2026-08,3,2026-10,NW08,Normal,0,0,2016-2025,0;0;0;0;0;0;1;0;1;0,0.2,0.0,0.0,Normal,1.0,0.819,Normal,547,0,0,Normal,0,0.1,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,provisional
-2026-08,3,2026-10,NW09,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,provisional
-2026-08,3,2026-10,NW10,Normal,1,150,2016-2025,0;0;0;3;0;0;1;1;0;2,0.7,0.0,1.0,Normal,0.503,0.844,Normal,1033,0,150,Normal,0,0.3,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,provisional
-2026-08,3,2026-10,NW11,Normal,0,0,2016-2025,0;0;0;0;0;0;1;0;1;0,0.2,0.0,0.0,Normal,1.0,0.819,Normal,67,0,0,Normal,0,0.1,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,provisional
-2026-08,3,2026-10,NW12,Normal,0,0,2016-2025,0;1;1;0;1;0;0;0;0;0,0.3,0.0,0.0,Normal,1.0,0.741,Normal,438,0,0,Normal,0,0.3,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,provisional
-2026-07,4,2026-10,NW01,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,provisional
-2026-07,4,2026-10,NW02,Normal,0,0,2016-2025,0;0;0;0;0;0;4;0;0;1,0.5,0.0,0.0,Normal,1.0,0.607,Normal,275,0,0,Normal,0,0.4,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,provisional
-2026-07,4,2026-10,NW03,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,provisional
-2026-07,4,2026-10,NW04,Normal,1,283,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,0.0,1.0,Normal,0,0,0,Above,1,0.0,0.0,0.0,Above,31,1,0.032,Normal,0.5,4,Above,Correct,provisional
-2026-07,4,2026-10,NW05,Normal,0,0,2016-2025,0;1;0;0;0;0;0;0;3;0,0.4,0.0,0.0,Normal,1.0,0.67,Normal,97,0,0,Normal,0,0.3,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,provisional
-2026-07,4,2026-10,NW06,Normal,0,0,2016-2025,0;1;1;0;1;0;0;0;1;1,0.5,0.0,1.0,Normal,1.0,0.607,Normal,1333,0,168,Normal,0,0.2,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,provisional
-2026-07,4,2026-10,NW07,Normal,0,0,2016-2025,0;0;1;0;0;0;0;0;0;0,0.1,0.0,0.0,Normal,1.0,0.905,Normal,52,0,0,Normal,0,0.1,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,provisional
-2026-07,4,2026-10,NW08,Normal,0,0,2016-2025,0;0;0;0;0;0;1;0;1;0,0.2,0.0,0.0,Normal,1.0,0.819,Normal,547,0,0,Normal,0,0.1,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,provisional
-2026-07,4,2026-10,NW09,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,provisional
-2026-07,4,2026-10,NW10,Normal,1,150,2016-2025,0;0;0;3;0;0;1;1;0;2,0.7,0.0,1.0,Normal,0.503,0.844,Normal,1033,0,150,Normal,0,0.3,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,provisional
-2026-07,4,2026-10,NW11,Normal,0,0,2016-2025,0;0;0;0;0;0;1;0;1;0,0.2,0.0,0.0,Normal,1.0,0.819,Normal,67,0,0,Normal,0,0.1,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,provisional
-2026-07,4,2026-10,NW12,Normal,0,0,2016-2025,0;1;1;0;1;0;0;0;0;0,0.3,0.0,0.0,Normal,1.0,0.741,Normal,438,0,0,Normal,0,0.3,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,provisional
-2026-11,1,2026-11,NW01,Normal,0,0,2016-2025,0;0;0;0;0;0;1;0;0;0,0.1,0.0,0.0,Normal,1.0,0.905,Normal,14,0,0,Normal,0,0.1,0.0,0.0,Normal,29,0,0.0,Below,-0.25,4,Normal,Correct,in progress
-2026-11,1,2026-11,NW02,Normal,0,0,2016-2025,0;0;0;0;0;0;2;0;0;0,0.2,0.0,0.0,Normal,1.0,0.819,Normal,41,0,0,Normal,0,0.1,0.0,0.0,Normal,29,0,0.0,Below,-0.25,4,Normal,Correct,in progress
-2026-11,1,2026-11,NW03,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,29,0,0.0,Below,-0.25,4,Normal,Correct,in progress
-2026-11,1,2026-11,NW04,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,29,0,0.0,Below,-0.25,4,Normal,Correct,in progress
-2026-11,1,2026-11,NW05,Normal,0,0,2016-2025,0;1;0;0;0;0;0;0;0;0,0.1,0.0,0.0,Normal,1.0,0.905,Normal,117,0,0,Normal,0,0.1,0.0,0.0,Normal,29,0,0.0,Below,-0.25,4,Normal,Correct,in progress
-2026-11,1,2026-11,NW06,Normal,1,243,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,0.0,1.0,Normal,0,0,0,Above,0,0.0,0.0,0.0,Normal,29,0,0.0,Below,0.0,4,Normal,Correct,in progress
-2026-11,1,2026-11,NW07,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,29,0,0.0,Below,-0.25,4,Normal,Correct,in progress
-2026-11,1,2026-11,NW08,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,29,0,0.0,Below,-0.25,4,Normal,Correct,in progress
-2026-11,1,2026-11,NW09,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,29,0,0.0,Below,-0.25,4,Normal,Correct,in progress
-2026-11,1,2026-11,NW10,Normal,0,0,2016-2025,0;0;1;0;0;0;0;0;0;0,0.1,0.0,0.0,Normal,1.0,0.905,Normal,36,0,0,Normal,0,0.0,0.0,0.0,Normal,29,0,0.0,Below,-0.25,4,Normal,Correct,in progress
-2026-11,1,2026-11,NW11,Normal,1,179,2016-2025,0;0;0;1;0;0;0;0;0;0,0.1,0.0,0.0,Normal,0.095,0.995,Normal,12,0,0,Above,1,0.1,0.0,0.0,Above,29,0,0.0,Below,0.25,4,Normal,Correct,in progress
-2026-11,1,2026-11,NW12,Normal,0,0,2016-2025,0;0;0;0;1;0;0;0;0;0,0.1,0.0,0.0,Normal,1.0,0.905,Normal,514,0,0,Normal,0,0.1,0.0,0.0,Normal,29,0,0.0,Below,-0.25,4,Normal,Correct,in progress
-2026-09,3,2026-11,NW01,Normal,0,0,2016-2025,0;0;0;0;0;0;1;0;0;0,0.1,0.0,0.0,Normal,1.0,0.905,Normal,14,0,0,Normal,0,0.1,0.0,0.0,Normal,29,0,0.0,Below,-0.25,4,Normal,Correct,in progress
-2026-09,3,2026-11,NW02,Normal,0,0,2016-2025,0;0;0;0;0;0;2;0;0;0,0.2,0.0,0.0,Normal,1.0,0.819,Normal,41,0,0,Normal,0,0.1,0.0,0.0,Normal,29,0,0.0,Below,-0.25,4,Normal,Correct,in progress
-2026-09,3,2026-11,NW03,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,29,0,0.0,Below,-0.25,4,Normal,Correct,in progress
-2026-09,3,2026-11,NW04,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,29,0,0.0,Below,-0.25,4,Normal,Correct,in progress
-2026-09,3,2026-11,NW05,Normal,0,0,2016-2025,0;1;0;0;0;0;0;0;0;0,0.1,0.0,0.0,Normal,1.0,0.905,Normal,117,0,0,Normal,0,0.1,0.0,0.0,Normal,29,0,0.0,Below,-0.25,4,Normal,Correct,in progress
-2026-09,3,2026-11,NW06,Normal,1,243,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,0.0,1.0,Normal,0,0,0,Above,0,0.0,0.0,0.0,Normal,29,0,0.0,Below,0.0,4,Normal,Correct,in progress
-2026-09,3,2026-11,NW07,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,29,0,0.0,Below,-0.25,4,Normal,Correct,in progress
-2026-09,3,2026-11,NW08,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,29,0,0.0,Below,-0.25,4,Normal,Correct,in progress
-2026-09,3,2026-11,NW09,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,29,0,0.0,Below,-0.25,4,Normal,Correct,in progress
-2026-09,3,2026-11,NW10,Normal,0,0,2016-2025,0;0;1;0;0;0;0;0;0;0,0.1,0.0,0.0,Normal,1.0,0.905,Normal,36,0,0,Normal,0,0.0,0.0,0.0,Normal,29,0,0.0,Below,-0.25,4,Normal,Correct,in progress
-2026-09,3,2026-11,NW11,Normal,1,179,2016-2025,0;0;0;1;0;0;0;0;0;0,0.1,0.0,0.0,Normal,0.095,0.995,Normal,12,0,0,Above,1,0.1,0.0,0.0,Above,29,0,0.0,Below,0.25,4,Normal,Correct,in progress
-2026-09,3,2026-11,NW12,Normal,0,0,2016-2025,0;0;0;0;1;0;0;0;0;0,0.1,0.0,0.0,Normal,1.0,0.905,Normal,514,0,0,Normal,0,0.1,0.0,0.0,Normal,29,0,0.0,Below,-0.25,4,Normal,Correct,in progress
-2026-08,4,2026-11,NW01,Normal,0,0,2016-2025,0;0;0;0;0;0;1;0;0;0,0.1,0.0,0.0,Normal,1.0,0.905,Normal,14,0,0,Normal,0,0.1,0.0,0.0,Normal,29,0,0.0,Below,-0.25,4,Normal,Correct,in progress
-2026-08,4,2026-11,NW02,Normal,0,0,2016-2025,0;0;0;0;0;0;2;0;0;0,0.2,0.0,0.0,Normal,1.0,0.819,Normal,41,0,0,Normal,0,0.1,0.0,0.0,Normal,29,0,0.0,Below,-0.25,4,Normal,Correct,in progress
-2026-08,4,2026-11,NW03,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,29,0,0.0,Below,-0.25,4,Normal,Correct,in progress
-2026-08,4,2026-11,NW04,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,29,0,0.0,Below,-0.25,4,Normal,Correct,in progress
-2026-08,4,2026-11,NW05,Normal,0,0,2016-2025,0;1;0;0;0;0;0;0;0;0,0.1,0.0,0.0,Normal,1.0,0.905,Normal,117,0,0,Normal,0,0.1,0.0,0.0,Normal,29,0,0.0,Below,-0.25,4,Normal,Correct,in progress
-2026-08,4,2026-11,NW06,Normal,1,243,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,0.0,1.0,Normal,0,0,0,Above,0,0.0,0.0,0.0,Normal,29,0,0.0,Below,0.0,4,Normal,Correct,in progress
-2026-08,4,2026-11,NW07,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,29,0,0.0,Below,-0.25,4,Normal,Correct,in progress
-2026-08,4,2026-11,NW08,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,29,0,0.0,Below,-0.25,4,Normal,Correct,in progress
-2026-08,4,2026-11,NW09,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,29,0,0.0,Below,-0.25,4,Normal,Correct,in progress
-2026-08,4,2026-11,NW10,Normal,0,0,2016-2025,0;0;1;0;0;0;0;0;0;0,0.1,0.0,0.0,Normal,1.0,0.905,Normal,36,0,0,Normal,0,0.0,0.0,0.0,Normal,29,0,0.0,Below,-0.25,4,Normal,Correct,in progress
-2026-08,4,2026-11,NW11,Normal,1,179,2016-2025,0;0;0;1;0;0;0;0;0;0,0.1,0.0,0.0,Normal,0.095,0.995,Normal,12,0,0,Above,1,0.1,0.0,0.0,Above,29,0,0.0,Below,0.25,4,Normal,Correct,in progress
-2026-08,4,2026-11,NW12,Normal,0,0,2016-2025,0;0;0;0;1;0;0;0;0;0,0.1,0.0,0.0,Normal,1.0,0.905,Normal,514,0,0,Normal,0,0.1,0.0,0.0,Normal,29,0,0.0,Below,-0.25,4,Normal,Correct,in progress
+2026-09,2,2026-10,NW01,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,final
+2026-09,2,2026-10,NW02,Normal,0,0,2016-2025,0;0;0;0;0;0;4;0;0;1,0.5,0.0,0.0,Normal,1.0,0.607,Normal,275,0,0,Normal,0,0.4,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,final
+2026-09,2,2026-10,NW03,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,final
+2026-09,2,2026-10,NW04,Normal,1,283,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,0.0,1.0,Normal,0,0,0,Above,1,0.0,0.0,0.0,Above,31,1,0.032,Normal,0.5,4,Above,Correct,final
+2026-09,2,2026-10,NW05,Normal,0,0,2016-2025,0;1;0;0;0;0;0;0;3;0,0.4,0.0,0.0,Normal,1.0,0.67,Normal,97,0,0,Normal,0,0.3,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,final
+2026-09,2,2026-10,NW06,Normal,0,0,2016-2025,0;1;1;0;1;0;0;0;1;1,0.5,0.0,1.0,Normal,1.0,0.607,Normal,1333,0,168,Normal,0,0.2,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,final
+2026-09,2,2026-10,NW07,Normal,0,0,2016-2025,0;0;1;0;0;0;0;0;0;0,0.1,0.0,0.0,Normal,1.0,0.905,Normal,52,0,0,Normal,0,0.1,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,final
+2026-09,2,2026-10,NW08,Normal,0,0,2016-2025,0;0;0;0;0;0;1;0;1;0,0.2,0.0,0.0,Normal,1.0,0.819,Normal,547,0,0,Normal,0,0.1,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,final
+2026-09,2,2026-10,NW09,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,final
+2026-09,2,2026-10,NW10,Normal,1,150,2016-2025,0;0;0;3;0;0;1;1;0;2,0.7,0.0,1.0,Normal,0.503,0.844,Normal,1033,0,150,Normal,0,0.3,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,final
+2026-09,2,2026-10,NW11,Normal,0,0,2016-2025,0;0;0;0;0;0;1;0;1;0,0.2,0.0,0.0,Normal,1.0,0.819,Normal,67,0,0,Normal,0,0.1,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,final
+2026-09,2,2026-10,NW12,Normal,0,0,2016-2025,0;1;1;0;1;0;0;0;0;0,0.3,0.0,0.0,Normal,1.0,0.741,Normal,438,0,0,Normal,0,0.3,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,final
+2026-08,3,2026-10,NW01,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,final
+2026-08,3,2026-10,NW02,Normal,0,0,2016-2025,0;0;0;0;0;0;4;0;0;1,0.5,0.0,0.0,Normal,1.0,0.607,Normal,275,0,0,Normal,0,0.4,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,final
+2026-08,3,2026-10,NW03,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,final
+2026-08,3,2026-10,NW04,Normal,1,283,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,0.0,1.0,Normal,0,0,0,Above,1,0.0,0.0,0.0,Above,31,1,0.032,Normal,0.5,4,Above,Correct,final
+2026-08,3,2026-10,NW05,Normal,0,0,2016-2025,0;1;0;0;0;0;0;0;3;0,0.4,0.0,0.0,Normal,1.0,0.67,Normal,97,0,0,Normal,0,0.3,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,final
+2026-08,3,2026-10,NW06,Normal,0,0,2016-2025,0;1;1;0;1;0;0;0;1;1,0.5,0.0,1.0,Normal,1.0,0.607,Normal,1333,0,168,Normal,0,0.2,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,final
+2026-08,3,2026-10,NW07,Normal,0,0,2016-2025,0;0;1;0;0;0;0;0;0;0,0.1,0.0,0.0,Normal,1.0,0.905,Normal,52,0,0,Normal,0,0.1,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,final
+2026-08,3,2026-10,NW08,Normal,0,0,2016-2025,0;0;0;0;0;0;1;0;1;0,0.2,0.0,0.0,Normal,1.0,0.819,Normal,547,0,0,Normal,0,0.1,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,final
+2026-08,3,2026-10,NW09,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,final
+2026-08,3,2026-10,NW10,Normal,1,150,2016-2025,0;0;0;3;0;0;1;1;0;2,0.7,0.0,1.0,Normal,0.503,0.844,Normal,1033,0,150,Normal,0,0.3,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,final
+2026-08,3,2026-10,NW11,Normal,0,0,2016-2025,0;0;0;0;0;0;1;0;1;0,0.2,0.0,0.0,Normal,1.0,0.819,Normal,67,0,0,Normal,0,0.1,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,final
+2026-08,3,2026-10,NW12,Normal,0,0,2016-2025,0;1;1;0;1;0;0;0;0;0,0.3,0.0,0.0,Normal,1.0,0.741,Normal,438,0,0,Normal,0,0.3,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,final
+2026-07,4,2026-10,NW01,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,final
+2026-07,4,2026-10,NW02,Normal,0,0,2016-2025,0;0;0;0;0;0;4;0;0;1,0.5,0.0,0.0,Normal,1.0,0.607,Normal,275,0,0,Normal,0,0.4,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,final
+2026-07,4,2026-10,NW03,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,final
+2026-07,4,2026-10,NW04,Normal,1,283,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,0.0,1.0,Normal,0,0,0,Above,1,0.0,0.0,0.0,Above,31,1,0.032,Normal,0.5,4,Above,Correct,final
+2026-07,4,2026-10,NW05,Normal,0,0,2016-2025,0;1;0;0;0;0;0;0;3;0,0.4,0.0,0.0,Normal,1.0,0.67,Normal,97,0,0,Normal,0,0.3,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,final
+2026-07,4,2026-10,NW06,Normal,0,0,2016-2025,0;1;1;0;1;0;0;0;1;1,0.5,0.0,1.0,Normal,1.0,0.607,Normal,1333,0,168,Normal,0,0.2,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,final
+2026-07,4,2026-10,NW07,Normal,0,0,2016-2025,0;0;1;0;0;0;0;0;0;0,0.1,0.0,0.0,Normal,1.0,0.905,Normal,52,0,0,Normal,0,0.1,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,final
+2026-07,4,2026-10,NW08,Normal,0,0,2016-2025,0;0;0;0;0;0;1;0;1;0,0.2,0.0,0.0,Normal,1.0,0.819,Normal,547,0,0,Normal,0,0.1,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,final
+2026-07,4,2026-10,NW09,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,final
+2026-07,4,2026-10,NW10,Normal,1,150,2016-2025,0;0;0;3;0;0;1;1;0;2,0.7,0.0,1.0,Normal,0.503,0.844,Normal,1033,0,150,Normal,0,0.3,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,final
+2026-07,4,2026-10,NW11,Normal,0,0,2016-2025,0;0;0;0;0;0;1;0;1;0,0.2,0.0,0.0,Normal,1.0,0.819,Normal,67,0,0,Normal,0,0.1,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,final
+2026-07,4,2026-10,NW12,Normal,0,0,2016-2025,0;1;1;0;1;0;0;0;0;0,0.3,0.0,0.0,Normal,1.0,0.741,Normal,438,0,0,Normal,0,0.3,0.0,0.0,Normal,31,0,0.0,Below,-0.25,4,Normal,Correct,final
+2026-11,1,2026-11,NW01,Normal,0,0,2016-2025,0;0;0;0;0;0;1;0;0;0,0.1,0.0,0.0,Normal,1.0,0.905,Normal,14,0,0,Normal,0,0.1,0.0,0.0,Normal,30,0,0.0,Below,-0.25,4,Normal,Correct,provisional
+2026-11,1,2026-11,NW02,Normal,0,0,2016-2025,0;0;0;0;0;0;2;0;0;0,0.2,0.0,0.0,Normal,1.0,0.819,Normal,41,0,0,Normal,0,0.1,0.0,0.0,Normal,30,0,0.0,Below,-0.25,4,Normal,Correct,provisional
+2026-11,1,2026-11,NW03,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,30,0,0.0,Below,-0.25,4,Normal,Correct,provisional
+2026-11,1,2026-11,NW04,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,30,0,0.0,Below,-0.25,4,Normal,Correct,provisional
+2026-11,1,2026-11,NW05,Normal,0,0,2016-2025,0;1;0;0;0;0;0;0;0;0,0.1,0.0,0.0,Normal,1.0,0.905,Normal,117,0,0,Normal,0,0.1,0.0,0.0,Normal,30,0,0.0,Below,-0.25,4,Normal,Correct,provisional
+2026-11,1,2026-11,NW06,Normal,1,243,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,0.0,1.0,Normal,0,0,0,Above,0,0.0,0.0,0.0,Normal,30,0,0.0,Below,0.0,4,Normal,Correct,provisional
+2026-11,1,2026-11,NW07,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,30,0,0.0,Below,-0.25,4,Normal,Correct,provisional
+2026-11,1,2026-11,NW08,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,30,0,0.0,Below,-0.25,4,Normal,Correct,provisional
+2026-11,1,2026-11,NW09,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,30,0,0.0,Below,-0.25,4,Normal,Correct,provisional
+2026-11,1,2026-11,NW10,Normal,0,0,2016-2025,0;0;1;0;0;0;0;0;0;0,0.1,0.0,0.0,Normal,1.0,0.905,Normal,36,0,0,Normal,0,0.0,0.0,0.0,Normal,30,0,0.0,Below,-0.25,4,Normal,Correct,provisional
+2026-11,1,2026-11,NW11,Normal,1,179,2016-2025,0;0;0;1;0;0;0;0;0;0,0.1,0.0,0.0,Normal,0.095,0.995,Normal,12,0,0,Above,1,0.1,0.0,0.0,Above,30,0,0.0,Below,0.25,4,Normal,Correct,provisional
+2026-11,1,2026-11,NW12,Normal,0,0,2016-2025,0;0;0;0;1;0;0;0;0;0,0.1,0.0,0.0,Normal,1.0,0.905,Normal,514,0,0,Normal,0,0.1,0.0,0.0,Normal,30,0,0.0,Below,-0.25,4,Normal,Correct,provisional
+2026-09,3,2026-11,NW01,Normal,0,0,2016-2025,0;0;0;0;0;0;1;0;0;0,0.1,0.0,0.0,Normal,1.0,0.905,Normal,14,0,0,Normal,0,0.1,0.0,0.0,Normal,30,0,0.0,Below,-0.25,4,Normal,Correct,provisional
+2026-09,3,2026-11,NW02,Normal,0,0,2016-2025,0;0;0;0;0;0;2;0;0;0,0.2,0.0,0.0,Normal,1.0,0.819,Normal,41,0,0,Normal,0,0.1,0.0,0.0,Normal,30,0,0.0,Below,-0.25,4,Normal,Correct,provisional
+2026-09,3,2026-11,NW03,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,30,0,0.0,Below,-0.25,4,Normal,Correct,provisional
+2026-09,3,2026-11,NW04,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,30,0,0.0,Below,-0.25,4,Normal,Correct,provisional
+2026-09,3,2026-11,NW05,Normal,0,0,2016-2025,0;1;0;0;0;0;0;0;0;0,0.1,0.0,0.0,Normal,1.0,0.905,Normal,117,0,0,Normal,0,0.1,0.0,0.0,Normal,30,0,0.0,Below,-0.25,4,Normal,Correct,provisional
+2026-09,3,2026-11,NW06,Normal,1,243,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,0.0,1.0,Normal,0,0,0,Above,0,0.0,0.0,0.0,Normal,30,0,0.0,Below,0.0,4,Normal,Correct,provisional
+2026-09,3,2026-11,NW07,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,30,0,0.0,Below,-0.25,4,Normal,Correct,provisional
+2026-09,3,2026-11,NW08,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,30,0,0.0,Below,-0.25,4,Normal,Correct,provisional
+2026-09,3,2026-11,NW09,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,30,0,0.0,Below,-0.25,4,Normal,Correct,provisional
+2026-09,3,2026-11,NW10,Normal,0,0,2016-2025,0;0;1;0;0;0;0;0;0;0,0.1,0.0,0.0,Normal,1.0,0.905,Normal,36,0,0,Normal,0,0.0,0.0,0.0,Normal,30,0,0.0,Below,-0.25,4,Normal,Correct,provisional
+2026-09,3,2026-11,NW11,Normal,1,179,2016-2025,0;0;0;1;0;0;0;0;0;0,0.1,0.0,0.0,Normal,0.095,0.995,Normal,12,0,0,Above,1,0.1,0.0,0.0,Above,30,0,0.0,Below,0.25,4,Normal,Correct,provisional
+2026-09,3,2026-11,NW12,Normal,0,0,2016-2025,0;0;0;0;1;0;0;0;0;0,0.1,0.0,0.0,Normal,1.0,0.905,Normal,514,0,0,Normal,0,0.1,0.0,0.0,Normal,30,0,0.0,Below,-0.25,4,Normal,Correct,provisional
+2026-08,4,2026-11,NW01,Normal,0,0,2016-2025,0;0;0;0;0;0;1;0;0;0,0.1,0.0,0.0,Normal,1.0,0.905,Normal,14,0,0,Normal,0,0.1,0.0,0.0,Normal,30,0,0.0,Below,-0.25,4,Normal,Correct,provisional
+2026-08,4,2026-11,NW02,Normal,0,0,2016-2025,0;0;0;0;0;0;2;0;0;0,0.2,0.0,0.0,Normal,1.0,0.819,Normal,41,0,0,Normal,0,0.1,0.0,0.0,Normal,30,0,0.0,Below,-0.25,4,Normal,Correct,provisional
+2026-08,4,2026-11,NW03,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,30,0,0.0,Below,-0.25,4,Normal,Correct,provisional
+2026-08,4,2026-11,NW04,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,30,0,0.0,Below,-0.25,4,Normal,Correct,provisional
+2026-08,4,2026-11,NW05,Normal,0,0,2016-2025,0;1;0;0;0;0;0;0;0;0,0.1,0.0,0.0,Normal,1.0,0.905,Normal,117,0,0,Normal,0,0.1,0.0,0.0,Normal,30,0,0.0,Below,-0.25,4,Normal,Correct,provisional
+2026-08,4,2026-11,NW06,Normal,1,243,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,0.0,1.0,Normal,0,0,0,Above,0,0.0,0.0,0.0,Normal,30,0,0.0,Below,0.0,4,Normal,Correct,provisional
+2026-08,4,2026-11,NW07,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,30,0,0.0,Below,-0.25,4,Normal,Correct,provisional
+2026-08,4,2026-11,NW08,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,30,0,0.0,Below,-0.25,4,Normal,Correct,provisional
+2026-08,4,2026-11,NW09,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,30,0,0.0,Below,-0.25,4,Normal,Correct,provisional
+2026-08,4,2026-11,NW10,Normal,0,0,2016-2025,0;0;1;0;0;0;0;0;0;0,0.1,0.0,0.0,Normal,1.0,0.905,Normal,36,0,0,Normal,0,0.0,0.0,0.0,Normal,30,0,0.0,Below,-0.25,4,Normal,Correct,provisional
+2026-08,4,2026-11,NW11,Normal,1,179,2016-2025,0;0;0;1;0;0;0;0;0;0,0.1,0.0,0.0,Normal,0.095,0.995,Normal,12,0,0,Above,1,0.1,0.0,0.0,Above,30,0,0.0,Below,0.25,4,Normal,Correct,provisional
+2026-08,4,2026-11,NW12,Normal,0,0,2016-2025,0;0;0;0;1;0;0;0;0;0,0.1,0.0,0.0,Normal,1.0,0.905,Normal,514,0,0,Normal,0,0.1,0.0,0.0,Normal,30,0,0.0,Below,-0.25,4,Normal,Correct,provisional
+2026-11,2,2026-12,NW01,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,,,,,0.0,3,Normal,Correct,in progress
+2026-11,2,2026-12,NW02,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,,,,,0.0,3,Normal,Correct,in progress
+2026-11,2,2026-12,NW03,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,,,,,0.0,3,Normal,Correct,in progress
+2026-11,2,2026-12,NW04,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,,,,,0.0,3,Normal,Correct,in progress
+2026-11,2,2026-12,NW05,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,,,,,0.0,3,Normal,Correct,in progress
+2026-11,2,2026-12,NW06,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,,,,,0.0,3,Normal,Correct,in progress
+2026-11,2,2026-12,NW07,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,,,,,0.0,3,Normal,Correct,in progress
+2026-11,2,2026-12,NW08,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,,,,,0.0,3,Normal,Correct,in progress
+2026-11,2,2026-12,NW09,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,,,,,0.0,3,Normal,Correct,in progress
+2026-11,2,2026-12,NW10,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,,,,,0.0,3,Normal,Correct,in progress
+2026-11,2,2026-12,NW11,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,,,,,0.0,3,Normal,Correct,in progress
+2026-11,2,2026-12,NW12,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,,,,,0.0,3,Normal,Correct,in progress
+2026-09,4,2026-12,NW01,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,,,,,0.0,3,Normal,Correct,in progress
+2026-09,4,2026-12,NW02,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,,,,,0.0,3,Normal,Correct,in progress
+2026-09,4,2026-12,NW03,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,,,,,0.0,3,Normal,Correct,in progress
+2026-09,4,2026-12,NW04,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,,,,,0.0,3,Normal,Correct,in progress
+2026-09,4,2026-12,NW05,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,,,,,0.0,3,Normal,Correct,in progress
+2026-09,4,2026-12,NW06,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,,,,,0.0,3,Normal,Correct,in progress
+2026-09,4,2026-12,NW07,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,,,,,0.0,3,Normal,Correct,in progress
+2026-09,4,2026-12,NW08,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,,,,,0.0,3,Normal,Correct,in progress
+2026-09,4,2026-12,NW09,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,,,,,0.0,3,Normal,Correct,in progress
+2026-09,4,2026-12,NW10,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,,,,,0.0,3,Normal,Correct,in progress
+2026-09,4,2026-12,NW11,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,,,,,0.0,3,Normal,Correct,in progress
+2026-09,4,2026-12,NW12,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,,,,,0.0,3,Normal,Correct,in progress
