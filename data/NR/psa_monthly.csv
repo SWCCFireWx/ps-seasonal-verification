@@ -827,21 +827,39 @@ month,psa,days,stations,raws,asos,precip_in,precip_stations,precip_normal_in,pre
 2026-10,NR16,31,23,10,13,0.5,14,1.14,37,62.5,84.0,5.4,13,39.5,28.7,38.84,31,0,23.9,32.92,0,,yes
 2026-10,NR17,31,16,4,12,0.4,6,1.67,10,57.7,77.0,5.7,12,49.2,18.9,24.88,31,0,18.0,25.09,1,J. CLARK SALYER (1 cold day),yes
 2026-10,NR18,31,16,3,13,0.4,7,1.58,29,61.1,83.2,5.7,13,46.1,19.2,25.31,31,0,19.7,29.16,0,,yes
-2026-11,NR01,30,9,5,4,2.13,6,5.8,63,43.4,55.4,2.1,4,77.0,7.8,15.14,29,0,4.4,13.25,3,SADDLE PASS (2 hot days); PRIEST LAKE (1 cold day); MAGEE PEAK (3 hot days),yes
-2026-11,NR02,30,11,10,1,1.49,11,1.35,156,41.4,59.0,2.1,1,78.6,7.5,14.48,30,0,4.1,12.93,5,"FISHER RIVER (1 cold day); BC BALDY (1 hot day); STILLWATER (1 cold day, 1 rain flag); BOORMAN (1 hot day); SWANEY (2 hot days)",yes
-2026-11,NR03,30,9,9,0,3.12,9,,,44.2,58.0,,0,74.2,8.0,15.8,29,0,4.8,13.99,2,KELLY (1 cold day); DENT (2 cold days),yes
-2026-11,NR04,30,14,11,3,1.38,12,1.18,106,43.0,60.8,2.4,3,74.9,9.3,17.14,30,0,5.7,13.47,4,PARDEE (2 hot days); PISTOL CREEK (1 hot day); POINT 6 (1 hot day); Plains (2 cold days),yes
-2026-11,NR05,30,4,2,2,2.61,4,1.38,177,48.8,62.0,2.3,2,61.5,15.4,27.14,28,0,13.7,32.96,1,Lewiston (1 cold day),yes
-2026-11,NR06,30,20,18,2,1.67,17,,,45.6,59.5,3.2,2,61.3,13.8,23.61,30,0,6.8,16.76,6,"POWELL (1 hot day); SLATE CREEK (1 hot day); SOUTHFORK (2 hot days, 1 rain flag); STEVI (1 rain flag); SMITH CREEK (2 hot days); Hamilton (2 cold days)",yes
-2026-11,NR07,30,13,13,0,1.14,12,,,42.2,60.0,,0,64.2,11.1,19.98,30,0,5.6,15.76,4,ST. MARY (1 hot day); CONDON WORK CENTER (1 hot day); BENCHMARK (2 hot days); GATES PARK (1 hot day),yes
-2026-11,NR08,30,8,6,2,0.77,7,0.6,77,43.2,62.0,4.1,2,57.6,14.0,23.64,30,0,6.9,21.04,1,CLEARWATER (1 cold day),yes
-2026-11,NR09,30,15,11,4,0.88,13,0.55,154,44.2,61.0,4.7,4,50.7,14.7,25.08,30,0,9.5,25.75,5,WISE RIVER (2 cold days); HARKNESS (2 hot days); STEELE CREEK (1 cold day); Bozeman/Gallatin (2 cold days); Dillon Airport (1 cold day),yes
-2026-11,NR10,30,6,3,3,0.56,4,0.42,69,45.4,62.4,4.1,3,50.3,20.4,32.44,30,0,15.4,35.99,2,Golf (1 cold day); Cut Bank (Awos) (1 cold day),yes
-2026-11,NR11,30,20,11,9,0.71,15,0.65,154,47.7,66.1,4.3,9,46.5,18.3,30.16,30,0,11.8,30.34,7,"JUDITH PEAK (reads dry, 1 hot day); ELKHORN (1 hot day); WHITE SULPHUR SPRING (1 cold day); CRAZY (1 hot day); Kilo (1 cold day); Fort Benton (2 cold days); Helena Regional (1 cold day)",yes
-2026-11,NR12,30,14,12,2,1.1,11,2.06,69,40.4,56.5,5.3,2,54.9,16.4,30.38,30,0,7.1,19.01,5,"SHENANGO (reads wet, 1 hot day); HEBGEN LAKE (1 cold day); YELLOW MULE (reads dry); DERBY MOUNTAIN (2 hot days); TIMBERCREST (1 hot day)",yes
-2026-11,NR13,30,14,11,3,0.76,13,0.5,168,49.7,66.5,6.6,3,50.0,21.1,28.57,30,0,14.7,27.1,2,ROCKY BOY (1 hot day); ZORTMAN BLM (1 hot day),yes
-2026-11,NR14,30,18,12,6,0.87,12,0.46,209,51.0,66.0,5.4,6,45.4,24.9,32.56,30,0,16.7,29.43,5,"WOLF MOUNTAIN (reads wet); PRYOR MOUNTAIN (1 hot day); FORT HOWES (reads dry, 1 cold day); Big Horn County (1 cold day); Laurel (1 cold day)",yes
-2026-11,NR15,30,18,5,13,0.7,9,0.51,121,46.0,61.65,8.3,13,60.3,17.5,22.21,30,0,15.7,29.3,1,Tioga (1 hot day),yes
-2026-11,NR16,30,24,10,14,0.77,14,0.45,119,48.2,63.0,6.5,14,56.8,18.7,25.68,30,0,17.0,27.93,5,KNOWLTON (1 hot day); Glen Ullin (1 hot day); Glendive(Awos) (1 cold day); Sidney-Richland (1 hot day); Ekalaka (1 hot day),yes
-2026-11,NR17,30,16,4,12,0.59,6,0.83,119,44.3,61.0,10.4,11,68.5,11.9,18.95,30,0,10.9,21.93,1,Grand_Forks_Afb (1 hot day),yes
-2026-11,NR18,30,16,3,13,1.23,7,0.64,157,46.7,61.0,8.7,13,63.0,13.9,19.99,29,0,15.1,25.15,1,Rands (1 cold day),yes
+2026-11,NR01,30,9,5,4,3.84,6,5.8,63,43.3,55.4,2.1,4,77.2,7.7,15.14,30,0,4.3,13.25,3,SADDLE PASS (2 hot days); PRIEST LAKE (1 cold day); MAGEE PEAK (3 hot days),yes
+2026-11,NR02,30,11,10,1,2.0,11,1.35,156,41.5,59.0,2.2,1,78.7,7.6,14.48,30,0,4.2,12.93,5,"FISHER RIVER (1 cold day); BC BALDY (1 hot day); STILLWATER (1 cold day, 1 rain flag); BOORMAN (1 hot day); SWANEY (2 hot days)",yes
+2026-11,NR03,30,9,9,0,3.58,9,,,44.1,58.0,,0,74.8,7.8,15.8,30,0,4.7,13.99,2,KELLY (1 cold day); DENT (2 cold days),yes
+2026-11,NR04,30,14,11,3,1.57,12,1.18,106,43.0,60.8,2.4,3,74.6,9.2,17.14,30,0,5.9,13.47,4,PARDEE (2 hot days); PISTOL CREEK (1 hot day); POINT 6 (1 hot day); Plains (2 cold days),yes
+2026-11,NR05,30,4,2,2,2.69,4,1.38,177,48.8,62.0,2.3,2,61.5,14.7,27.14,30,0,13.1,32.96,1,Lewiston (1 cold day),yes
+2026-11,NR06,30,20,18,2,2.27,17,,,45.5,59.5,3.2,2,61.3,13.8,23.61,30,0,6.8,16.76,6,"POWELL (1 hot day); SLATE CREEK (1 hot day); SOUTHFORK (2 hot days, 1 rain flag); STEVI (1 cold day, 1 rain flag); SMITH CREEK (2 hot days); Hamilton (2 cold days)",yes
+2026-11,NR07,30,13,13,0,1.95,12,,,42.0,60.0,,0,65.1,11.1,19.98,30,0,5.6,15.76,6,"HORNET (reads dry); ST. MARY (1 hot day, 1 rain flag); CONDON WORK CENTER (1 hot day); PONY CREEK (1 hot day); BENCHMARK (2 hot days); GATES PARK (1 hot day)",yes
+2026-11,NR08,30,8,6,2,0.78,7,0.6,77,43.2,62.0,4.1,2,57.8,14.0,23.64,30,0,6.9,21.04,1,CLEARWATER (1 cold day),yes
+2026-11,NR09,30,15,11,4,0.96,13,0.55,154,44.1,61.0,4.7,4,51.0,14.6,25.08,30,0,9.5,25.75,5,WISE RIVER (2 cold days); HARKNESS (2 hot days); STEELE CREEK (1 cold day); Bozeman/Gallatin (2 cold days); Dillon Airport (1 cold day),yes
+2026-11,NR10,30,6,3,3,0.55,3,0.42,69,45.4,62.4,4.2,3,50.1,20.5,32.44,30,0,15.6,35.99,3,BROWNING (reads dry); Golf (1 cold day); Cut Bank (Awos) (1 cold day),yes
+2026-11,NR11,30,20,11,9,0.71,15,0.65,154,47.7,66.1,4.4,9,46.5,18.8,30.16,30,0,12.4,30.34,7,"JUDITH PEAK (reads dry, 1 hot day); ELKHORN (1 hot day); WHITE SULPHUR SPRING (1 cold day); CRAZY (1 hot day); Kilo (1 cold day); Fort Benton (2 cold days); Helena Regional (1 cold day)",yes
+2026-11,NR12,30,14,12,2,1.31,11,2.06,69,40.4,56.5,5.3,2,54.8,16.4,30.38,30,0,7.1,19.01,5,"SHENANGO (reads wet, 1 hot day); HEBGEN LAKE (1 cold day); YELLOW MULE (reads dry); DERBY MOUNTAIN (2 hot days); TIMBERCREST (1 hot day)",yes
+2026-11,NR13,30,14,11,3,0.76,13,0.5,168,49.9,66.5,6.6,3,49.7,21.3,28.57,30,0,14.9,27.1,2,ROCKY BOY (2 hot days); ZORTMAN BLM (1 hot day),yes
+2026-11,NR14,30,18,12,6,0.87,12,0.46,209,51.1,66.0,5.4,6,45.5,25.0,32.56,30,0,16.9,29.43,5,"WOLF MOUNTAIN (reads wet); PRYOR MOUNTAIN (1 hot day); FORT HOWES (reads dry, 1 cold day); Big Horn County (1 cold day); Laurel (1 cold day)",yes
+2026-11,NR15,30,18,5,13,0.7,9,0.51,121,46.0,61.65,8.3,13,60.3,17.6,22.21,30,0,15.8,29.3,1,Tioga (1 hot day),yes
+2026-11,NR16,30,24,10,14,0.77,14,0.45,119,48.2,63.0,6.5,14,56.7,19.0,25.68,30,0,17.3,27.93,5,KNOWLTON (1 hot day); Glen Ullin (1 hot day); Glendive(Awos) (1 cold day); Sidney-Richland (1 hot day); Ekalaka (1 hot day),yes
+2026-11,NR17,30,16,4,12,0.59,6,0.83,119,44.3,61.0,10.4,11,68.6,12.2,18.95,30,0,11.0,21.93,1,Grand_Forks_Afb (1 hot day),yes
+2026-11,NR18,30,16,3,13,1.23,7,0.64,157,46.7,61.0,8.7,13,63.0,14.1,19.99,30,0,15.3,25.15,1,Rands (1 cold day),yes
+2026-12,NR01,1,9,5,4,0.31,5,0.21,,44.6,44.6,8.2,4,76.0,3.6,3.59,1,0,4.9,4.93,2,SADDLE PASS (reads dry); Bonners Ferry (reads dry),1 of 31 days
+2026-12,NR02,1,11,10,1,0.36,6,0.04,,44.0,44.0,12.9,1,88.0,2.1,2.08,1,0,0.0,0.0,5,LIBBY (reads dry); BC BALDY (reads wet); YAAK (UPPER FORD) (reads wet); STILLWATER (reads wet); SWANEY (reads wet),1 of 31 days
+2026-12,NR03,1,8,8,0,0.32,8,,,42.0,42.0,,0,87.5,0.9,0.94,1,0,0.0,0.0,0,,1 of 31 days
+2026-12,NR04,1,14,11,3,0.14,12,0.04,,47.0,47.0,12.0,3,76.0,3.9,3.92,1,0,4.5,4.53,0,,1 of 31 days
+2026-12,NR05,1,4,2,2,0.0,4,0.06,,46.4,46.4,4.4,2,69.6,9.5,9.54,1,0,9.7,9.72,0,,1 of 31 days
+2026-12,NR06,1,19,17,2,0.06,18,0.15,,46.0,46.0,9.9,2,73.0,4.2,4.22,1,0,0.0,0.0,0,,1 of 31 days
+2026-12,NR07,1,13,13,0,0.42,9,,,44.0,44.0,,0,61.0,4.1,4.14,1,0,0.0,0.0,4,WEST GLACIER (1 rain flag); POLEBRIDGE (reads dry); HORNET (reads dry); ST. MARY (reads wet),1 of 31 days
+2026-12,NR08,1,8,6,2,0.0,7,0.02,,43.5,43.5,10.6,2,57.5,4.2,4.2,1,0,0.0,0.0,0,,1 of 31 days
+2026-12,NR09,1,15,11,4,0.0,13,0.01,,44.0,44.0,12.5,4,51.0,4.4,4.39,1,0,0.0,0.0,0,,1 of 31 days
+2026-12,NR10,1,6,3,3,0.01,4,0.01,,47.5,47.5,12.8,3,45.6,17.1,17.07,1,0,18.4,18.43,1,BROWNING (reads dry),1 of 31 days
+2026-12,NR11,1,20,11,9,0.0,15,0.02,,49.6,49.6,12.2,8,44.0,17.5,17.48,1,0,16.7,16.68,0,,1 of 31 days
+2026-12,NR12,1,14,12,2,0.06,13,0.07,,36.5,36.5,7.8,2,73.0,5.3,5.33,1,0,0.0,0.0,0,,1 of 31 days
+2026-12,NR13,1,14,11,3,0.0,13,0.01,,50.0,50.0,15.2,3,50.0,23.6,23.58,1,0,19.4,19.44,0,,1 of 31 days
+2026-12,NR14,1,18,12,6,0.0,14,0.01,,53.4,53.4,15.5,6,40.6,24.1,24.06,1,0,18.1,18.05,0,,1 of 31 days
+2026-12,NR15,1,18,5,13,0.0,9,0.01,,48.0,48.0,18.1,12,49.2,22.1,22.11,1,0,18.4,18.43,0,,1 of 31 days
+2026-12,NR16,1,24,10,14,0.0,14,0.01,,56.5,56.5,20.9,12,38.8,26.9,26.94,1,0,20.9,20.95,0,,1 of 31 days
+2026-12,NR17,1,16,4,12,0.0,6,0.03,,39.2,39.2,11.6,11,64.2,15.7,15.73,1,0,12.6,12.57,0,,1 of 31 days
+2026-12,NR18,1,16,3,13,0.0,7,0.02,,46.4,46.4,15.6,13,55.1,20.7,20.71,1,0,15.7,15.69,0,,1 of 31 days

@@ -5447,5 +5447,9 @@ date,station_id,name,type,psa,flag,value,neighbors,neighbor_value,note
 2026-11-29,51608,HANGMAN,RAWS,RM11,missed,0.0,8,0.61,no rain while most neighbors got rain
 2026-11-29,53004,JONES HILL,RAWS,RM17,missed,0.0,8,0.88,no rain while most neighbors got rain
 2026-11-29,ASOS-LXV,Leadville/Lake Co.,ASOS,RM17,missed,0.0,8,0.96,no rain while most neighbors got rain
-2026-11-30,ASOS-COD,Cody Muni (Awos),ASOS,RM02,hot,47.0,3,35.4,max temp much warmer than neighbors
-2026-11-30,ASOS-GUC,Gunnison Co. (Awos),ASOS,RM17,cold,39.0,5,48.7,max temp much colder than neighbors
+2026-11-30,481411,WIND RIVER,RAWS,RM08,hot,38.0,4,29.3,max temp much warmer than neighbors
+2026-11-30,ASOS-SHR,Sheridan Co. Arpt,ASOS,RM04,cold,42.0,3,50.2,max temp much colder than neighbors
+2026-12-01,50901,NORTH STERLING,RAWS,RM25,cold,52.0,7,61.0,max temp much colder than neighbors
+2026-12-01,ASOS-CCU,Red Cliff Pass (Cdot),ASOS,RM15,cold,32.0,8,40.1,max temp much colder than neighbors
+2026-12-01,ASOS-DWX,Dixon,ASOS,RM10,hot,61.0,7,51.3,max temp much warmer than neighbors
+2026-12-01,ASOS-FNL,Fort Collins (Awos),ASOS,RM12,cold,40.0,8,57.5,max temp much colder than neighbors

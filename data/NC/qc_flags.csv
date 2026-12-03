@@ -6436,3 +6436,13 @@ date,station_id,name,type,psa,flag,value,neighbors,neighbor_value,note
 2026-11-29,42309,WOODACRE,RAWS,NC03A,bad_rain,14.11,0,,impossible rain total
 2026-11-29,42312,MIDDLE PEAK,RAWS,NC03A,bad_rain,14.95,0,,impossible rain total
 2026-11-29,ASOS-TRK,Truckee-Tahoe,ASOS,NC08,missed,0.0,8,1.86,no rain while most neighbors got rain
+2026-11-30,40101,CAMP SIX,RAWS,NC04,bad_rain,19.51,0,,impossible rain total
+2026-11-30,40102,GASQUET 2,RAWS,NC04,bad_rain,17.6,0,,impossible rain total
+2026-11-30,40105,SHIP MTN,RAWS,NC04,bad_rain,17.29,0,,impossible rain total
+2026-11-30,40105,SHIP MTN,RAWS,NC04,hot,85.0,8,40.0,max temp much warmer than neighbors
+2026-11-30,41102,SAC NWR,RAWS,NC05,missed,0.0,8,1.11,no rain while most neighbors got rain
+2026-11-30,ASOS-RBL,Red Bluff Municipal,ASOS,NC05,missed,0.0,8,1.04,no rain while most neighbors got rain
+2026-11-30,ASOS-RDD,Redding Municipal,ASOS,NC05,missed,0.0,8,1.67,no rain while most neighbors got rain
+2026-11-30,ASOS-SJC,San Jose Intl A,ASOS,NC03A,missed,0.0,8,0.66,no rain while most neighbors got rain
+2026-12-01,40105,SHIP MTN,RAWS,NC04,hot,87.0,8,38.1,max temp much warmer than neighbors
+2026-12-01,40618,SIMS,RAWS,NC04,wet,2.1,8,0.48,far more rain than any neighbor

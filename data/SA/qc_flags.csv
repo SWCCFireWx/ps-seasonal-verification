@@ -18627,18 +18627,57 @@ date,station_id,name,type,psa,flag,value,neighbors,neighbor_value,note
 2026-11-29,10402,BROWNSBORO,RAWS,SA38,wet,11.71,8,1.51,far more rain than any neighbor
 2026-11-29,10702,BANKHEAD,RAWS,SA38,wet,10.41,7,1.34,far more rain than any neighbor
 2026-11-29,55522208,BAINBRIDGE,RAWS,SA42,hot,69.0,8,60.3,max temp much warmer than neighbors
-2026-11-29,55522240,COCHRAN,RAWS,SA41,hot,63.0,8,54.2,max temp much warmer than neighbors
+2026-11-29,55522240,COCHRAN,RAWS,SA41,hot,63.0,8,54.4,max temp much warmer than neighbors
 2026-11-29,80202,NAVAL LIVE OAKS,RAWS,SA47,wet,6.17,8,0.98,far more rain than any neighbor
 2026-11-29,ASOS-27K,Georgetown,ASOS,SA26,missed,0.0,7,0.5,no rain while most neighbors got rain
-2026-11-29,ASOS-BGD,Borger/Hutchinson,ASOS,SA01,cold,41.0,5,52.3,max temp much colder than neighbors
 2026-11-29,ASOS-EKQ,Monticello,ASOS,SA27,missed,0.0,8,1.7,no rain while most neighbors got rain
 2026-11-29,ASOS-END,Vance Afb/Enid,ASOS,SA03,wet,1.15,5,0.12,far more rain than any neighbor
 2026-11-29,ASOS-FFT,Capital City Airport/Frankfort,ASOS,SA26,missed,0.0,8,0.62,no rain while most neighbors got rain
 2026-11-29,ASOS-LHW,Ft Stewart/Wright,ASOS,SA46,missed,0.0,8,0.53,no rain while most neighbors got rain
+2026-11-29,ASOS-MRF,Marfa,ASOS,SA08,cold,31.0,4,62.7,max temp much colder than neighbors
 2026-11-29,ASOS-NQA,Memphis Nas,ASOS,SA24,hot,80.6,8,66.2,max temp much warmer than neighbors
 2026-11-29,ASOS-RYY,Marietta,ASOS,SA40,missed,0.0,8,0.56,no rain while most neighbors got rain
 2026-11-29,ASOS-TWT,Sturgis,ASOS,SA26,missed,0.0,8,0.62,no rain while most neighbors got rain
+2026-11-30,10402,BROWNSBORO,RAWS,SA38,wet,2.47,6,0.13,far more rain than any neighbor
+2026-11-30,10702,BANKHEAD,RAWS,SA38,wet,1.48,5,0.16,far more rain than any neighbor
+2026-11-30,15501,SANDERS HILL,RAWS,SA39,rain_alone,1.84,3,0.0,rain no neighbor saw
+2026-11-30,159801,YELLOW CREEK,RAWS,SA27,hot,135.0,8,52.8,max temp much warmer than neighbors
+2026-11-30,168541,BIG BRANCH NWR,RAWS,SA21A,rain_alone,0.62,6,0.01,rain no neighbor saw
+2026-11-30,227401,RAGLAND HILLS,RAWS,SA22A,rain_alone,3.45,8,0.0,rain no neighbor saw
+2026-11-30,311001,WARRENTON,RAWS,SA33,wet,1.83,8,0.39,far more rain than any neighbor
+2026-11-30,380201,TABLE ROCK,RAWS,SA31C,hot,68.0,8,59.5,max temp much warmer than neighbors
+2026-11-30,381201,CAROLINA SANDHILLS,RAWS,SA35,wet,1.63,8,0.33,far more rain than any neighbor
+2026-11-30,55522208,BAINBRIDGE,RAWS,SA42,hot,69.0,8,60.0,max temp much warmer than neighbors
+2026-11-30,55522309,LOCUST GAP,RAWS,SA31A,missed,0.0,8,2.96,no rain while most neighbors got rain
+2026-11-30,80202,NAVAL LIVE OAKS,RAWS,SA47,wet,3.92,6,0.92,far more rain than any neighbor
+2026-11-30,98401,ADEL,RAWS,SA42,wet,1.78,8,0.23,far more rain than any neighbor
 2026-11-30,ASOS-ALI,Alice Intl Airport,ASOS,SA14,cold,48.0,8,67.5,max temp much colder than neighbors
-2026-11-30,ASOS-DWH,Houston/D.W. Hooks,ASOS,SA13,cold,49.0,8,63.6,max temp much colder than neighbors
-2026-11-30,ASOS-PVG,Norfolk/Hampton Roads,ASOS,SA30,bad_rain,39.98,0,,impossible rain total
-2026-11-30,ASOS-T35,Cameron,ASOS,SA11,cold,49.0,8,62.9,max temp much colder than neighbors
+2026-11-30,ASOS-ANB,Anniston,ASOS,SA38,missed,0.0,6,2.54,no rain while most neighbors got rain
+2026-11-30,ASOS-BHM,Birmingham Muni,ASOS,SA38,missed,0.0,4,1.78,no rain while most neighbors got rain
+2026-11-30,ASOS-CEU,Clemson/Oconee County,ASOS,SA31C,missed,0.0,8,2.26,no rain while most neighbors got rain
+2026-11-30,ASOS-CHA,Chattanooga/Lovell,ASOS,SA25,missed,0.0,8,0.92,no rain while most neighbors got rain
+2026-11-30,ASOS-DNN,Dalton Muni Airport,ASOS,SA40,missed,0.0,8,0.92,no rain while most neighbors got rain
+2026-11-30,ASOS-EET,Alabaster,ASOS,SA38,missed,0.0,5,1.06,no rain while most neighbors got rain
+2026-11-30,ASOS-GVL,Gainsville,ASOS,SA40,missed,0.0,8,3.12,no rain while most neighbors got rain
+2026-11-30,ASOS-GZH,Evergreen,ASOS,SA39,missed,0.0,4,0.61,no rain while most neighbors got rain
+2026-11-30,ASOS-MGM,Montgomery/Dannelly,ASOS,SA39,missed,0.0,3,1.28,no rain while most neighbors got rain
+2026-11-30,ASOS-MRF,Marfa,ASOS,SA08,cold,39.0,4,71.7,max temp much colder than neighbors
+2026-11-30,ASOS-OQT,Oak Ridge,ASOS,SA25,missed,0.0,8,0.68,no rain while most neighbors got rain
+2026-11-30,ASOS-RMG,Rome/Russell(Ramos),ASOS,SA40,missed,0.0,8,1.69,no rain while most neighbors got rain
+2026-11-30,ASOS-T35,Cameron,ASOS,SA11,cold,49.0,8,63.2,max temp much colder than neighbors
+2026-11-30,ASOS-TOI,Troy Municipal,ASOS,SA39,missed,0.0,3,1.28,no rain while most neighbors got rain
+2026-11-30,ASOS-TYS,Knoxville Municipal,ASOS,SA25B,missed,0.0,8,1.17,no rain while most neighbors got rain
+2026-12-01,159801,YELLOW CREEK,RAWS,SA27,cold,49.0,8,58.9,max temp much colder than neighbors
+2026-12-01,55522208,BAINBRIDGE,RAWS,SA42,hot,70.0,8,61.8,max temp much warmer than neighbors
+2026-12-01,55522240,COCHRAN,RAWS,SA41,hot,68.0,8,58.5,max temp much warmer than neighbors
+2026-12-01,ASOS-5R8,De Quincy,ASOS,SA19,cold,54.0,8,67.7,max temp much colder than neighbors
+2026-12-01,ASOS-8A1,Guntersville,ASOS,SA38,cold,39.2,8,62.4,max temp much colder than neighbors
+2026-12-01,ASOS-AGR,Macgill Afb,ASOS,SA49,missed,0.0,7,1.1,no rain while most neighbors got rain
+2026-12-01,ASOS-APF,Naples Municipal,ASOS,SA50,missed,0.0,8,1.55,no rain while most neighbors got rain
+2026-12-01,ASOS-BKD,Breckenridge,ASOS,SA05,cold,65.0,6,75.1,max temp much colder than neighbors
+2026-12-01,ASOS-FFA,Kill_Devil_Hills,ASOS,SA34,hot,78.0,8,56.0,max temp much warmer than neighbors
+2026-12-01,ASOS-HHW,Hugo,ASOS,SA17A,cold,60.8,7,70.2,max temp much colder than neighbors
+2026-12-01,ASOS-MRF,Marfa,ASOS,SA08,cold,53.0,4,73.7,max temp much colder than neighbors
+2026-12-01,ASOS-ONX,Currituck,ASOS,SA34,hot,73.0,8,53.5,max temp much warmer than neighbors
+2026-12-01,ASOS-TPF,Tampa/Knight,ASOS,SA49,missed,0.0,8,0.53,no rain while most neighbors got rain
+2026-12-01,ASOS-VDF,Vandenberg Airport/Tampa,ASOS,SA49,missed,0.0,8,0.53,no rain while most neighbors got rain

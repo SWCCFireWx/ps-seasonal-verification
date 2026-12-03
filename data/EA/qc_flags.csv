@@ -10483,7 +10483,19 @@ date,station_id,name,type,psa,flag,value,neighbors,neighbor_value,note
 2026-11-29,234801,MBOT,RAWS,EA13,wet,5.91,8,1.0,far more rain than any neighbor
 2026-11-29,ASOS-2W6,Leonardtown,ASOS,EA24,bad_rain,57.6,0,,impossible rain total
 2026-11-29,ASOS-UNU,Juneau,ASOS,EA05,rain_alone,1.45,7,0.0,rain no neighbor saw
+2026-11-30,128905,TIPSAW LAKE,RAWS,EA14,rain_alone,0.69,6,0.01,rain no neighbor saw
+2026-11-30,206901,HOLLY,RAWS,EA08,rain_alone,0.73,8,0.04,rain no neighbor saw
+2026-11-30,336001,BLUE ROCK,RAWS,EA16,wet,1.63,8,0.22,far more rain than any neighbor
+2026-11-30,360112,HOPEWELL,RAWS,EA24,wet,2.71,8,0.64,far more rain than any neighbor
+2026-11-30,361291,QUARRY TRAIL,RAWS,EA17,wet,2.48,8,0.29,far more rain than any neighbor
 2026-11-30,ASOS-2R2,Henricks County,ASOS,EA11,rain_alone,0.92,8,0.03,rain no neighbor saw
 2026-11-30,ASOS-2W6,Leonardtown,ASOS,EA24,bad_rain,57.6,0,,impossible rain total
-2026-11-30,ASOS-PVC,Provincetown (Awos),ASOS,EA23,missed,0.0,8,0.59,no rain while most neighbors got rain
-2026-11-30,ASOS-VAY,South Jersey Regional Airport,ASOS,EA24,missed,0.0,8,0.53,no rain while most neighbors got rain
+2026-11-30,ASOS-BHB,Bar Habor,ASOS,EA22,missed,0.0,3,1.44,no rain while most neighbors got rain
+2026-11-30,ASOS-BID,Block Island (Awos),ASOS,EA23,missed,0.0,7,0.71,no rain while most neighbors got rain
+2026-11-30,ASOS-MSV,Monticello,ASOS,EA23,missed,0.0,8,0.69,no rain while most neighbors got rain
+2026-11-30,ASOS-PVC,Provincetown (Awos),ASOS,EA23,missed,0.0,8,0.83,no rain while most neighbors got rain
+2026-11-30,ASOS-VAY,South Jersey Regional Airport,ASOS,EA24,missed,0.0,8,0.64,no rain while most neighbors got rain
+2026-12-01,180302,CATOCTIN MOUNTAIN,RAWS,EA24,rain_alone,3.12,8,0.0,rain no neighbor saw
+2026-12-01,ASOS-MZZ,Marion,ASOS,EA11,hot,70.0,8,46.0,max temp much warmer than neighbors
+2026-12-01,ASOS-UNU,Juneau,ASOS,EA05,rain_alone,2.56,6,0.0,rain no neighbor saw
+2026-12-01,ASOS-VER,Booneville,ASOS,EA09,hot,97.7,8,57.6,max temp much warmer than neighbors
