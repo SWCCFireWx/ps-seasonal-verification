@@ -10499,3 +10499,9 @@ date,station_id,name,type,psa,flag,value,neighbors,neighbor_value,note
 2026-12-01,ASOS-MZZ,Marion,ASOS,EA11,hot,70.0,8,46.0,max temp much warmer than neighbors
 2026-12-01,ASOS-UNU,Juneau,ASOS,EA05,rain_alone,2.56,6,0.0,rain no neighbor saw
 2026-12-01,ASOS-VER,Booneville,ASOS,EA09,hot,97.7,8,57.6,max temp much warmer than neighbors
+2026-12-02,180302,CATOCTIN MOUNTAIN,RAWS,EA24,rain_alone,1.63,8,0.0,rain no neighbor saw
+2026-12-02,ASOS-2W6,Leonardtown,ASOS,EA24,bad_rain,30.0,0,,impossible rain total
+2026-12-02,ASOS-MBL,Manistee,ASOS,EA07,cold,39.0,7,51.6,max temp much colder than neighbors
+2026-12-02,ASOS-MZZ,Marion,ASOS,EA11,hot,70.0,8,57.8,max temp much warmer than neighbors
+2026-12-02,ASOS-UNU,Juneau,ASOS,EA05,rain_alone,0.61,6,0.0,rain no neighbor saw
+2026-12-02,ASOS-VER,Booneville,ASOS,EA09,hot,97.7,8,64.9,max temp much warmer than neighbors

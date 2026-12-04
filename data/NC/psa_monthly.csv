@@ -422,12 +422,12 @@ month,psa,days,stations,raws,asos,precip_in,precip_stations,precip_normal_in,pre
 2026-11,NC06,30,18,16,2,2.71,16,,,50.4,68.5,1.4,2,50.3,21.5,35.06,30,0,13.7,32.06,6,WEED AIRPORT (1 rain flag); BOLAM (1 hot day); COLD SPRINGS (1 hot day); SOLDIER MTN (2 cold days); Alturas (Was O00) (reads dry); Montague/Siskiyou (reads dry),yes
 2026-11,NC07,30,45,39,6,8.77,38,7.2,123,53.2,69.5,-1.2,5,47.9,19.0,37.76,30,0,9.0,24.98,11,"MANZANITA LAKE (1 rain flag); COLBY MOUNTAIN (1 hot day, 1 rain flag); CHESTER (2 cold days); PIERCE (2 hot days); CARPENTER RIDGE (1 rain flag); SADDLEBACK (2 cold days, 2 rain flags); DUNCAN (1 cold day); BEAVER (reads dry, 3 rain flags); HELL HOLE (2 hot days); Chester (runs cold); South Lake Tahoe (reads dry, 1 rain flag)",yes
 2026-11,NC08,30,14,12,2,2.83,12,,,50.5,65.5,-0.3,2,46.1,23.9,38.05,30,0,14.1,30.36,2,"SURPRISE VALLEY (1 cold day); Truckee-Tahoe (4 cold days, 1 rain flag)",yes
-2026-12,NC01,1,9,6,3,0.01,8,0.3,,58.5,58.5,2.6,2,64.5,0.0,0.0,1,0,0.0,0.0,0,,1 of 31 days
-2026-12,NC02,1,25,19,6,0.01,22,0.18,,57.0,57.0,5.1,6,64.0,7.3,7.27,1,0,10.7,10.73,2,RODEO VALLEY (reads wet); LAYTONVILLE (reads wet),1 of 31 days
-2026-12,NC03A,1,28,16,12,0.11,22,0.09,,60.8,60.8,1.6,11,67.8,2.5,2.48,1,0,4.5,4.5,1,SPRING VALLEY (reads wet),1 of 31 days
-2026-12,NC03B,1,14,11,3,0.1,11,0.08,,54.0,54.0,2.3,3,69.0,4.3,4.26,1,0,6.8,6.85,1,CORDOZA RIDGE (reads wet),1 of 31 days
-2026-12,NC04,1,36,33,3,0.06,34,0.21,,50.0,50.0,3.3,3,74.0,2.4,2.35,1,0,4.0,3.97,2,SHIP MTN (1 hot day); SIMS (1 rain flag),1 of 31 days
-2026-12,NC05,1,35,18,17,0.04,25,0.11,,63.0,63.0,3.8,17,52.0,6.7,6.67,1,0,11.1,11.05,7,WHISKEYTOWN HQ#2 (reads wet); MULE MOUNTAIN (reads wet); PATTYMOCUS (reads wet); LINCOLN (reads dry); PILOT HILL (reads wet); Aurburn Municipal Airport (reads dry); Cameron Park (reads dry),1 of 31 days
-2026-12,NC06,1,18,16,2,0.07,16,0.06,,42.0,42.0,3.8,2,75.5,12.3,12.3,1,0,10.6,10.55,2,BOLAM (reads wet); LOWER KLAMATH - FTS (reads wet),1 of 31 days
-2026-12,NC07,1,44,38,6,0.72,35,0.3,,45.0,45.0,-2.0,6,69.0,6.0,6.0,1,0,4.7,4.69,7,SEEDORCHARD (reads wet); BEAVER (reads dry); BALD MTN LOC (reads wet); OWENS CAMP (reads dry); BARON (reads dry); MOUNT ZION (reads wet); South Lake Tahoe (reads dry),1 of 31 days
-2026-12,NC08,1,14,12,2,1.53,11,,,41.0,41.0,-0.8,2,76.5,6.9,6.92,1,0,5.8,5.75,2,SURPRISE VALLEY (reads wet); Truckee-Tahoe (reads dry),1 of 31 days
+2026-12,NC01,2,9,6,3,0.01,8,0.59,,57.8,58.5,0.8,3,59.7,0.3,0.66,2,0,1.6,3.28,0,,2 of 31 days
+2026-12,NC02,2,25,19,6,0.01,21,0.33,,58.5,60.0,5.5,6,52.0,9.4,11.63,2,0,11.5,12.27,2,RODEO VALLEY (reads wet); LAYTONVILLE (reads wet),2 of 31 days
+2026-12,NC03A,2,28,16,12,0.14,20,0.18,,62.4,64.0,3.0,11,58.9,4.6,6.75,2,0,7.0,9.44,1,SPRING VALLEY (reads wet),2 of 31 days
+2026-12,NC03B,2,14,11,3,0.1,11,0.17,,58.2,62.5,4.6,3,56.0,7.7,11.16,2,0,9.6,12.45,1,CORDOZA RIDGE (reads wet),2 of 31 days
+2026-12,NC04,2,36,33,3,0.06,33,0.48,,50.9,51.8,2.7,3,62.5,4.0,5.75,2,0,5.7,7.51,2,SHIP MTN (2 hot days); SIMS (1 rain flag),2 of 31 days
+2026-12,NC05,2,35,18,17,0.04,21,0.25,,63.5,64.0,4.8,17,45.4,9.0,11.39,2,0,12.7,14.34,5,WHISKEYTOWN HQ#2 (reads wet); MULE MOUNTAIN (reads wet); PATTYMOCUS (reads wet); LINCOLN (reads dry); Cameron Park (reads dry),2 of 31 days
+2026-12,NC06,2,18,16,2,0.08,16,0.12,,43.8,45.5,2.2,2,66.8,13.5,14.75,2,0,11.2,11.82,2,BOLAM (reads wet); LOWER KLAMATH - FTS (reads wet),2 of 31 days
+2026-12,NC07,2,44,38,6,0.77,34,0.74,,49.2,53.5,1.2,6,60.5,8.3,10.6,2,0,7.1,9.51,6,SEEDORCHARD (reads wet); BEAVER (reads dry); OWENS CAMP (reads dry); BARON (reads dry); MOUNT ZION (reads wet); South Lake Tahoe (reads dry),2 of 31 days
+2026-12,NC08,2,14,12,2,1.53,11,,,42.9,44.8,2.1,2,70.5,7.2,7.46,2,0,5.4,5.75,1,SURPRISE VALLEY (reads wet),2 of 31 days

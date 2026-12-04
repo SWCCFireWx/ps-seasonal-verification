@@ -8494,3 +8494,7 @@ date,station_id,name,type,psa,flag,value,neighbors,neighbor_value,note
 2026-12-01,55522261,EUREKA VALLEY,RAWS,SC16,cold,47.0,4,55.9,max temp much colder than neighbors
 2026-12-01,ASOS-NUC,San Clemente (Awos),ASOS,SC08,missed,0.0,5,2.24,no rain while most neighbors got rain
 2026-12-01,ASOS-O32,Reedley,ASOS,SC05,missed,0.0,8,0.81,no rain while most neighbors got rain
+2026-12-02,44112,EL PORTAL,RAWS,SC02,hot,64.0,8,54.3,max temp much warmer than neighbors
+2026-12-02,44511,MOUNT TOM,RAWS,SC02,hot,48.0,8,39.6,max temp much warmer than neighbors
+2026-12-02,44722,BLACKROCK,RAWS,SC03,hot,59.0,8,38.7,max temp much warmer than neighbors
+2026-12-02,55522345,POPPET FLAT,RAWS,SC11,wet,1.78,8,0.36,far more rain than any neighbor
