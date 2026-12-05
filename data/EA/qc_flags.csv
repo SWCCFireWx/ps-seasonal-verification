@@ -10503,5 +10503,17 @@ date,station_id,name,type,psa,flag,value,neighbors,neighbor_value,note
 2026-12-02,ASOS-2W6,Leonardtown,ASOS,EA24,bad_rain,30.0,0,,impossible rain total
 2026-12-02,ASOS-MBL,Manistee,ASOS,EA07,cold,39.0,7,51.6,max temp much colder than neighbors
 2026-12-02,ASOS-MZZ,Marion,ASOS,EA11,hot,70.0,8,57.8,max temp much warmer than neighbors
-2026-12-02,ASOS-UNU,Juneau,ASOS,EA05,rain_alone,0.61,6,0.0,rain no neighbor saw
+2026-12-02,ASOS-UNU,Juneau,ASOS,EA05,rain_alone,0.61,7,0.0,rain no neighbor saw
 2026-12-02,ASOS-VER,Booneville,ASOS,EA09,hot,97.7,8,64.9,max temp much warmer than neighbors
+2026-12-03,ASOS-2W6,Leonardtown,ASOS,EA24,bad_rain,50.0,0,,impossible rain total
+2026-12-03,ASOS-COQ,Cloquet,ASOS,EA03,cold,35.6,8,44.0,max temp much colder than neighbors
+2026-12-03,ASOS-IPT,Williamsport,ASOS,EA19,cold,52.0,8,60.4,max temp much colder than neighbors
+2026-12-03,ASOS-MZZ,Marion,ASOS,EA11,hot,70.0,8,60.8,max temp much warmer than neighbors
+2026-12-03,ASOS-VER,Booneville,ASOS,EA09,hot,97.7,8,67.2,max temp much warmer than neighbors
+2026-12-04,200102,WAKEFIELD,RAWS,EA04,missed,0.0,8,0.71,no rain while most neighbors got rain
+2026-12-04,200503,PELKIE,RAWS,EA04,missed,0.0,4,0.51,no rain while most neighbors got rain
+2026-12-04,200802,LAKE MARY,RAWS,EA04,missed,0.0,8,0.54,no rain while most neighbors got rain
+2026-12-04,ASOS-2W6,Leonardtown,ASOS,EA24,bad_rain,50.0,0,,impossible rain total
+2026-12-04,ASOS-BLF,Bluefield/Mercer Co,ASOS,EA17,hot,62.0,8,53.9,max temp much warmer than neighbors
+2026-12-04,ASOS-MZZ,Marion,ASOS,EA11,hot,70.0,8,60.1,max temp much warmer than neighbors
+2026-12-04,ASOS-VER,Booneville,ASOS,EA09,hot,97.7,8,63.1,max temp much warmer than neighbors

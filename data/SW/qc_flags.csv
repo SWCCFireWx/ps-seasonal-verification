@@ -2584,3 +2584,7 @@ date,station_id,name,type,psa,flag,value,neighbors,neighbor_value,note
 2026-11-29,291002,BARTLEY,RAWS,SW10,hot,54.0,7,40.1,max temp much warmer than neighbors
 2026-12-01,291002,BARTLEY,RAWS,SW10,hot,57.0,7,48.2,max temp much warmer than neighbors
 2026-12-01,291408,SANDIA LAB,RAWS,SW11,wet,8.81,7,0.34,far more rain than any neighbor
+2026-12-03,20510,SUNSET POINT,RAWS,SW02,rain_alone,0.61,8,0.01,rain no neighbor saw
+2026-12-03,ASOS-INW,Winslow (Aut),ASOS,SW04,hot,56.0,4,47.1,max temp much warmer than neighbors
+2026-12-04,291002,BARTLEY,RAWS,SW10,hot,49.0,7,37.8,max temp much warmer than neighbors
+2026-12-04,ASOS-INW,Winslow (Aut),ASOS,SW04,hot,59.0,4,47.7,max temp much warmer than neighbors
