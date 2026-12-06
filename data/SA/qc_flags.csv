@@ -18695,6 +18695,7 @@ date,station_id,name,type,psa,flag,value,neighbors,neighbor_value,note
 2026-12-03,ASOS-HKS,Jackson/Hawkins Field,ASOS,SA22A,missed,0.0,5,0.5,no rain while most neighbors got rain
 2026-12-03,ASOS-JKA,Gulf Shores,ASOS,SA21C,hot,91.4,8,72.6,max temp much warmer than neighbors
 2026-12-03,ASOS-M01,Memphis - General Dewitt Spain,ASOS,SA24,missed,0.0,8,0.64,no rain while most neighbors got rain
+2026-12-03,ASOS-MRF,Marfa,ASOS,SA08,cold,44.0,4,61.7,max temp much colder than neighbors
 2026-12-03,ASOS-ONX,Currituck,ASOS,SA34,hot,73.0,8,64.4,max temp much warmer than neighbors
 2026-12-03,ASOS-PIB,Pine Belt Rgnl Awos,ASOS,SA22A,missed,0.0,8,0.56,no rain while most neighbors got rain
 2026-12-04,226502,COVINGTON,RAWS,SA22A,missed,0.0,8,0.76,no rain while most neighbors got rain
@@ -18704,18 +18705,29 @@ date,station_id,name,type,psa,flag,value,neighbors,neighbor_value,note
 2026-12-04,ASOS-27K,Georgetown,ASOS,SA26,missed,0.0,7,0.63,no rain while most neighbors got rain
 2026-12-04,ASOS-2A0,Dayton,ASOS,SA25,cold,57.2,8,68.3,max temp much colder than neighbors
 2026-12-04,ASOS-AHN,Athens Municipal,ASOS,SA41,missed,0.0,8,0.67,no rain while most neighbors got rain
-2026-12-04,ASOS-BKD,Breckenridge,ASOS,SA05,cold,64.6,6,75.8,max temp much colder than neighbors
+2026-12-04,ASOS-BKD,Breckenridge,ASOS,SA05,cold,65.0,6,75.7,max temp much colder than neighbors
 2026-12-04,ASOS-CDH,Camden,ASOS,SA18,wet,1.79,4,0.22,far more rain than any neighbor
 2026-12-04,ASOS-CFD,Brazos,ASOS,SA12,cold,71.2,8,83.1,max temp much colder than neighbors
-2026-12-04,ASOS-EKQ,Monticello,ASOS,SA27,hot,78.8,8,67.1,max temp much warmer than neighbors
 2026-12-04,ASOS-EKQ,Monticello,ASOS,SA27,missed,0.0,8,0.7,no rain while most neighbors got rain
 2026-12-04,ASOS-FFA,Kill_Devil_Hills,ASOS,SA34,hot,78.0,8,67.5,max temp much warmer than neighbors
 2026-12-04,ASOS-FFT,Capital City Airport/Frankfort,ASOS,SA26,missed,0.0,8,0.62,no rain while most neighbors got rain
 2026-12-04,ASOS-FTK,Fort Knox/Godman,ASOS,SA26,missed,0.0,8,0.72,no rain while most neighbors got rain
-2026-12-04,ASOS-GYI,Sherman/Denison,ASOS,SA06,cold,62.8,8,71.2,max temp much colder than neighbors
 2026-12-04,ASOS-HKA,Blytheville,ASOS,SA18,missed,0.0,6,0.95,no rain while most neighbors got rain
 2026-12-04,ASOS-HKS,Jackson/Hawkins Field,ASOS,SA22A,missed,0.0,5,1.5,no rain while most neighbors got rain
+2026-12-04,ASOS-MRF,Marfa,ASOS,SA08,cold,38.0,4,65.8,max temp much colder than neighbors
+2026-12-04,ASOS-OWB,Owensboro/Daviess,ASOS,SA26,missed,0.0,8,0.85,no rain while most neighbors got rain
 2026-12-04,ASOS-PDK,Atlanta/Dekalb,ASOS,SA40,missed,0.0,8,0.71,no rain while most neighbors got rain
-2026-12-04,ASOS-PVG,Norfolk/Hampton Roads,ASOS,SA30,rain_alone,10.0,8,0.03,rain no neighbor saw
-2026-12-04,ASOS-T89,Castroville,ASOS,SA14,cold,73.4,8,82.7,max temp much colder than neighbors
-2026-12-04,ASOS-TWT,Sturgis,ASOS,SA26,missed,0.0,8,0.87,no rain while most neighbors got rain
+2026-12-04,ASOS-RYY,Marietta,ASOS,SA40,missed,0.0,8,0.52,no rain while most neighbors got rain
+2026-12-04,ASOS-T89,Castroville,ASOS,SA14,cold,73.0,8,82.5,max temp much colder than neighbors
+2026-12-04,ASOS-TWT,Sturgis,ASOS,SA26,missed,0.0,8,0.82,no rain while most neighbors got rain
+2026-12-05,159801,YELLOW CREEK,RAWS,SA27,cold,53.0,8,71.7,max temp much colder than neighbors
+2026-12-05,36502,BLUFF CITY,RAWS,SA18,wet,1.04,3,0.25,far more rain than any neighbor
+2026-12-05,414501,"KIRBYVILLE, TX",RAWS,SA12,wet,2.86,8,0.46,far more rain than any neighbor
+2026-12-05,55522208,BAINBRIDGE,RAWS,SA42,hot,82.0,8,72.9,max temp much warmer than neighbors
+2026-12-05,55522240,COCHRAN,RAWS,SA41,hot,85.0,8,74.9,max temp much warmer than neighbors
+2026-12-05,80202,NAVAL LIVE OAKS,RAWS,SA47,hot,90.0,8,80.1,max temp much warmer than neighbors
+2026-12-05,ASOS-BKD,Breckenridge,ASOS,SA05,cold,68.5,6,76.9,max temp much colder than neighbors
+2026-12-05,ASOS-EKQ,Monticello,ASOS,SA27,hot,80.6,8,71.3,max temp much warmer than neighbors
+2026-12-05,ASOS-IXA,Roanoke Rapids,ASOS,SA33,cold,68.0,8,76.3,max temp much colder than neighbors
+2026-12-05,ASOS-PBF,Pine Bluff/Grider,ASOS,SA18,missed,0.0,6,0.91,no rain while most neighbors got rain
+2026-12-05,ASOS-PVG,Norfolk/Hampton Roads,ASOS,SA30,bad_rain,50.0,0,,impossible rain total
