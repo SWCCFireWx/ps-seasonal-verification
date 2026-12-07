@@ -18726,8 +18726,24 @@ date,station_id,name,type,psa,flag,value,neighbors,neighbor_value,note
 2026-12-05,55522208,BAINBRIDGE,RAWS,SA42,hot,82.0,8,72.9,max temp much warmer than neighbors
 2026-12-05,55522240,COCHRAN,RAWS,SA41,hot,85.0,8,74.9,max temp much warmer than neighbors
 2026-12-05,80202,NAVAL LIVE OAKS,RAWS,SA47,hot,90.0,8,80.1,max temp much warmer than neighbors
-2026-12-05,ASOS-BKD,Breckenridge,ASOS,SA05,cold,68.5,6,76.9,max temp much colder than neighbors
-2026-12-05,ASOS-EKQ,Monticello,ASOS,SA27,hot,80.6,8,71.3,max temp much warmer than neighbors
+2026-12-05,ASOS-BKD,Breckenridge,ASOS,SA05,cold,68.5,6,77.0,max temp much colder than neighbors
 2026-12-05,ASOS-IXA,Roanoke Rapids,ASOS,SA33,cold,68.0,8,76.3,max temp much colder than neighbors
+2026-12-05,ASOS-MRF,Marfa,ASOS,SA08,cold,48.0,4,68.2,max temp much colder than neighbors
 2026-12-05,ASOS-PBF,Pine Bluff/Grider,ASOS,SA18,missed,0.0,6,0.91,no rain while most neighbors got rain
-2026-12-05,ASOS-PVG,Norfolk/Hampton Roads,ASOS,SA30,bad_rain,50.0,0,,impossible rain total
+2026-12-06,159801,YELLOW CREEK,RAWS,SA27,cold,51.0,8,65.5,max temp much colder than neighbors
+2026-12-06,226502,COVINGTON,RAWS,SA22A,missed,0.0,8,0.72,no rain while most neighbors got rain
+2026-12-06,55522208,BAINBRIDGE,RAWS,SA42,hot,83.0,8,73.6,max temp much warmer than neighbors
+2026-12-06,80202,NAVAL LIVE OAKS,RAWS,SA47,hot,100.0,8,79.6,max temp much warmer than neighbors
+2026-12-06,82202,ST. MARKS  (EAST),RAWS,SA47,cold,72.0,7,83.1,max temp much colder than neighbors
+2026-12-06,ASOS-27K,Georgetown,ASOS,SA26,missed,0.0,7,0.68,no rain while most neighbors got rain
+2026-12-06,ASOS-AUO,Auburn-Opelika Apt,ASOS,SA39,missed,0.0,8,1.58,no rain while most neighbors got rain
+2026-12-06,ASOS-EKQ,Monticello,ASOS,SA27,hot,77.0,8,66.2,max temp much warmer than neighbors
+2026-12-06,ASOS-EKQ,Monticello,ASOS,SA27,missed,0.0,8,1.32,no rain while most neighbors got rain
+2026-12-06,ASOS-ELD,El Dorado/Goodwin,ASOS,SA18,missed,0.0,4,0.59,no rain while most neighbors got rain
+2026-12-06,ASOS-FFT,Capital City Airport/Frankfort,ASOS,SA26,missed,0.0,8,0.67,no rain while most neighbors got rain
+2026-12-06,ASOS-HKA,Blytheville,ASOS,SA18,missed,0.0,6,1.25,no rain while most neighbors got rain
+2026-12-06,ASOS-HKS,Jackson/Hawkins Field,ASOS,SA22A,missed,0.0,5,1.18,no rain while most neighbors got rain
+2026-12-06,ASOS-LZU,Lawrenceville,ASOS,SA40,missed,0.0,8,0.78,no rain while most neighbors got rain
+2026-12-06,ASOS-MCB,Mccomb/Lewis Field,ASOS,SA22A,missed,0.0,7,0.83,no rain while most neighbors got rain
+2026-12-06,ASOS-OCW,Washington/Warren,ASOS,SA34,cold,59.7,8,75.6,max temp much colder than neighbors
+2026-12-06,ASOS-TWT,Sturgis,ASOS,SA26,missed,0.0,8,1.17,no rain while most neighbors got rain

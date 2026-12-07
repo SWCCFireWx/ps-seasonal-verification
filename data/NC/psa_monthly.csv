@@ -422,12 +422,12 @@ month,psa,days,stations,raws,asos,precip_in,precip_stations,precip_normal_in,pre
 2026-11,NC06,30,18,16,2,2.71,16,,,50.4,68.5,1.4,2,50.3,21.5,35.06,30,0,13.7,32.06,6,WEED AIRPORT (1 rain flag); BOLAM (1 hot day); COLD SPRINGS (1 hot day); SOLDIER MTN (2 cold days); Alturas (Was O00) (reads dry); Montague/Siskiyou (reads dry),yes
 2026-11,NC07,30,45,39,6,8.77,38,7.2,123,53.2,69.5,-1.2,5,47.9,19.0,37.76,30,0,9.0,24.98,11,"MANZANITA LAKE (1 rain flag); COLBY MOUNTAIN (1 hot day, 1 rain flag); CHESTER (2 cold days); PIERCE (2 hot days); CARPENTER RIDGE (1 rain flag); SADDLEBACK (2 cold days, 2 rain flags); DUNCAN (1 cold day); BEAVER (reads dry, 3 rain flags); HELL HOLE (2 hot days); Chester (runs cold); South Lake Tahoe (reads dry, 1 rain flag)",yes
 2026-11,NC08,30,14,12,2,2.83,12,,,50.5,65.5,-0.3,2,46.1,23.9,38.05,30,0,14.1,30.36,2,"SURPRISE VALLEY (1 cold day); Truckee-Tahoe (4 cold days, 1 rain flag)",yes
-2026-12,NC01,5,9,6,3,2.94,8,1.48,,54.6,58.5,-1.0,3,66.1,0.2,0.66,5,0,1.0,3.28,0,,5 of 31 days
-2026-12,NC02,5,25,19,6,0.33,20,0.94,,55.8,60.0,2.6,6,55.5,8.0,11.63,5,0,9.8,12.27,2,MCGUIRES (reads wet); LAYTONVILLE (reads wet),5 of 31 days
-2026-12,NC03A,5,28,16,12,0.46,18,0.46,,59.4,64.0,0.6,12,59.5,4.3,7.62,5,0,6.2,9.44,4,LA HONDA (reads wet); SPRING VALLEY (reads wet); CALAVERAS ROAD (reads dry); Palo Alto Airport (1 cold day),5 of 31 days
-2026-12,NC03B,5,14,11,3,0.45,12,0.46,,54.9,62.5,1.2,3,59.0,7.2,11.16,5,0,9.3,12.62,0,,5 of 31 days
-2026-12,NC04,5,36,33,3,1.29,30,1.19,,47.4,51.8,0.0,3,68.4,2.3,5.75,5,0,2.6,7.51,7,"SHIP MTN (runs hot); QUARTZ HILL (reads dry); CALLAHAN #2 (reads dry); FRIEND MTN. (reads dry, 1 rain flag); BACKBONE (1 hot day); SUGARLOAF (SHF) (reads dry); SIMS (1 rain flag)",5 of 31 days
-2026-12,NC05,5,35,18,17,0.4,23,0.68,,59.0,64.0,0.7,17,52.9,9.0,12.01,5,0,11.3,14.34,4,WHISKEYTOWN HQ#2 (reads wet); MULE MOUNTAIN (reads wet); PATTYMOCUS (reads wet); Oroville (reads dry),5 of 31 days
-2026-12,NC06,5,18,16,2,0.44,13,0.25,,40.8,45.5,-0.8,2,71.1,11.0,14.75,5,0,6.6,11.82,5,WEED AIRPORT (reads dry); BRAZIE RANCH (reads dry); BOLAM (reads wet); LOWER KLAMATH - FTS (reads wet); Montague/Siskiyou (reads dry),5 of 31 days
-2026-12,NC07,5,44,38,6,1.35,37,1.89,,45.0,53.5,-2.6,6,66.4,5.8,10.6,5,0,2.8,9.51,5,HUMBUG SUMMIT (1 rain flag); SEEDORCHARD (reads wet); BARON (1 hot day); MOUNT ZION (reads wet); South Lake Tahoe (reads dry),5 of 31 days
-2026-12,NC08,5,14,12,2,1.58,12,,,40.1,44.8,-0.3,2,69.1,5.3,7.46,5,0,2.2,5.75,0,,5 of 31 days
+2026-12,NC01,6,9,6,3,2.94,8,1.78,,54.9,58.5,-0.8,3,64.9,0.3,0.71,6,0,1.4,3.28,0,,6 of 31 days
+2026-12,NC02,6,25,19,6,0.33,20,1.14,,55.0,60.0,1.9,6,56.0,8.2,11.63,6,0,9.9,12.27,2,MCGUIRES (reads wet); LAYTONVILLE (reads wet),6 of 31 days
+2026-12,NC03A,6,28,16,12,0.46,18,0.56,,59.0,64.0,0.2,12,59.5,4.6,7.62,6,0,6.4,9.44,4,LA HONDA (reads wet); SPRING VALLEY (reads wet); CALAVERAS ROAD (reads dry); Palo Alto Airport (1 cold day),6 of 31 days
+2026-12,NC03B,6,14,11,3,0.45,12,0.56,,54.2,62.5,-0.4,3,59.3,7.6,11.16,6,0,9.5,12.62,0,,6 of 31 days
+2026-12,NC04,6,36,33,3,1.29,30,1.44,,47.3,51.8,-0.2,3,66.5,2.0,5.75,6,0,2.2,7.51,7,"SHIP MTN (runs hot); QUARTZ HILL (reads dry); CALLAHAN #2 (reads dry); FRIEND MTN. (reads dry, 1 rain flag); BACKBONE (1 hot day); SUGARLOAF (SHF) (reads dry); SIMS (1 rain flag)",6 of 31 days
+2026-12,NC05,6,35,18,17,0.37,20,0.75,,58.3,64.0,0.2,17,54.3,9.3,12.01,6,0,11.2,14.34,5,WHISKEYTOWN HQ#2 (reads wet); MULE MOUNTAIN (reads wet); PATTYMOCUS (reads wet); Marysville/Yuba County (reads dry); Oroville (reads dry),6 of 31 days
+2026-12,NC06,6,18,16,2,0.44,13,0.3,,40.7,45.5,-1.2,2,68.9,10.1,14.75,6,0,5.5,11.82,5,WEED AIRPORT (reads dry); BRAZIE RANCH (reads dry); BOLAM (reads wet); LOWER KLAMATH - FTS (reads wet); Montague/Siskiyou (reads dry),6 of 31 days
+2026-12,NC07,6,44,38,6,1.35,37,2.27,,44.2,53.5,-3.0,6,64.0,5.3,10.6,6,0,2.4,9.51,5,HUMBUG SUMMIT (1 rain flag); SEEDORCHARD (reads wet); BARON (1 hot day); MOUNT ZION (reads wet); South Lake Tahoe (reads dry),6 of 31 days
+2026-12,NC08,6,14,12,2,1.58,12,,,39.4,44.8,-1.2,2,67.6,4.9,7.46,6,0,1.8,5.75,0,,6 of 31 days
