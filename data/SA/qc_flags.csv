@@ -18746,11 +18746,19 @@ date,station_id,name,type,psa,flag,value,neighbors,neighbor_value,note
 2026-12-06,ASOS-OCW,Washington/Warren,ASOS,SA34,cold,59.7,8,75.6,max temp much colder than neighbors
 2026-12-06,ASOS-TWT,Sturgis,ASOS,SA26,missed,0.0,8,1.17,no rain while most neighbors got rain
 2026-12-07,159801,YELLOW CREEK,RAWS,SA27,cold,47.0,8,64.8,max temp much colder than neighbors
-2026-12-07,313903,COW MOUNTAIN,RAWS,SA31A,wet,1.68,8,0.24,far more rain than any neighbor
+2026-12-07,313903,COW MOUNTAIN,RAWS,SA31A,wet,1.75,8,0.24,far more rain than any neighbor
 2026-12-07,55522208,BAINBRIDGE,RAWS,SA42,hot,76.0,8,67.9,max temp much warmer than neighbors
 2026-12-07,55522240,COCHRAN,RAWS,SA41,hot,75.0,8,65.8,max temp much warmer than neighbors
 2026-12-07,80202,NAVAL LIVE OAKS,RAWS,SA47,hot,93.0,8,72.6,max temp much warmer than neighbors
 2026-12-07,ASOS-EHR,Henderson City,ASOS,SA26,rain_alone,0.55,4,0.01,rain no neighbor saw
 2026-12-07,ASOS-HOP,Fort Campbell (Aaf),ASOS,SA26,bad_temp,141.4,0,,impossible temperature
 2026-12-07,ASOS-JAN,Jackson/Thompson,ASOS,SA22A,hot,68.0,5,57.2,max temp much warmer than neighbors
-2026-12-07,ASOS-PVG,Norfolk/Hampton Roads,ASOS,SA30,bad_rain,50.0,0,,impossible rain total
+2026-12-07,ASOS-MRF,Marfa,ASOS,SA08,cold,29.0,4,47.7,max temp much colder than neighbors
+2026-12-08,159801,YELLOW CREEK,RAWS,SA27,cold,46.0,8,58.6,max temp much colder than neighbors
+2026-12-08,55522208,BAINBRIDGE,RAWS,SA42,hot,73.0,8,63.8,max temp much warmer than neighbors
+2026-12-08,55522240,COCHRAN,RAWS,SA41,hot,69.0,8,60.1,max temp much warmer than neighbors
+2026-12-08,80202,NAVAL LIVE OAKS,RAWS,SA47,hot,84.0,8,65.8,max temp much warmer than neighbors
+2026-12-08,ASOS-FFA,Kill_Devil_Hills,ASOS,SA34,hot,78.0,8,55.0,max temp much warmer than neighbors
+2026-12-08,ASOS-ONX,Currituck,ASOS,SA34,hot,78.6,8,53.6,max temp much warmer than neighbors
+2026-12-08,ASOS-SNL,Shawnee Muni Airport,ASOS,SA03,rain_alone,0.68,3,0.0,rain no neighbor saw
+2026-12-08,ASOS-TMA,Tifton,ASOS,SA42,rain_alone,0.7,7,0.01,rain no neighbor saw
