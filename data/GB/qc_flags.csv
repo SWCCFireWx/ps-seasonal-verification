@@ -3877,7 +3877,7 @@ date,station_id,name,type,psa,flag,value,neighbors,neighbor_value,note
 2026-12-07,ASOS-ELY,Ely/Yelland Fld,ASOS,GB20,cold,22.0,5,35.8,max temp much colder than neighbors
 2026-12-07,ASOS-HTH,Hawthorne,ASOS,GB13,cold,42.8,5,50.9,max temp much colder than neighbors
 2026-12-08,103208,TRIANGLE,RAWS,GB03,hot,42.0,7,31.8,max temp much warmer than neighbors
-2026-12-08,260306,SPRUCE MOUNTAIN,RAWS,GB19,cold,20.0,4,34.1,max temp much colder than neighbors
+2026-12-08,260306,SPRUCE MOUNTAIN,RAWS,GB19,cold,21.0,4,34.1,max temp much colder than neighbors
 2026-12-08,260505,BEACON LIGHT,RAWS,GB14,cold,22.0,4,35.8,max temp much colder than neighbors
 2026-12-08,260805,CEDAR PASS,RAWS,GB20,hot,38.0,3,28.7,max temp much warmer than neighbors
 2026-12-08,999993,SEVEN MILE,RAWS,GB15,hot,37.0,3,21.8,max temp much warmer than neighbors
@@ -3887,3 +3887,17 @@ date,station_id,name,type,psa,flag,value,neighbors,neighbor_value,note
 2026-12-08,ASOS-ELY,Ely/Yelland Fld,ASOS,GB20,cold,29.0,5,37.2,max temp much colder than neighbors
 2026-12-08,ASOS-HTH,Hawthorne,ASOS,GB13,cold,44.6,5,56.9,max temp much colder than neighbors
 2026-12-08,ASOS-P68,Eureka (Ramos),ASOS,GB15,cold,26.0,6,36.4,max temp much colder than neighbors
+2026-12-09,260306,SPRUCE MOUNTAIN,RAWS,GB19,cold,37.0,4,45.1,max temp much colder than neighbors
+2026-12-09,260308,SPRING GULCH,RAWS,GB19,hot,49.0,3,39.9,max temp much warmer than neighbors
+2026-12-09,260501,AUSTIN,RAWS,GB15,hot,56.0,6,42.3,max temp much warmer than neighbors
+2026-12-09,260505,BEACON LIGHT,RAWS,GB14,cold,30.0,4,43.1,max temp much colder than neighbors
+2026-12-09,260805,CEDAR PASS,RAWS,GB20,hot,48.0,3,38.3,max temp much warmer than neighbors
+2026-12-09,261603,COYOTE WASH,RAWS,GB21,hot,56.0,4,48.0,max temp much warmer than neighbors
+2026-12-09,420913,DUGWAY-N,RAWS,GB25,hot,57.0,8,45.8,max temp much warmer than neighbors
+2026-12-09,421301,YELLOWSTONE DRAINAGE,RAWS,GB29,hot,41.0,8,32.3,max temp much warmer than neighbors
+2026-12-09,999993,SEVEN MILE,RAWS,GB15,hot,46.0,3,27.8,max temp much warmer than neighbors
+2026-12-09,ASOS-BAM,Battle Mountain,ASOS,GB14,cold,27.7,3,43.7,max temp much colder than neighbors
+2026-12-09,ASOS-EKO,Elko,ASOS,GB19,cold,23.0,3,50.4,max temp much colder than neighbors
+2026-12-09,ASOS-ENV,Wendover (Aut),ASOS,GB25,cold,43.0,3,52.5,max temp much colder than neighbors
+2026-12-09,ASOS-HTH,Hawthorne,ASOS,GB13,cold,48.2,5,61.0,max temp much colder than neighbors
+2026-12-09,ASOS-PGA,Page,ASOS,GB35,cold,48.0,4,58.9,max temp much colder than neighbors

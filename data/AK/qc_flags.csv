@@ -5853,5 +5853,12 @@ date,station_id,name,type,psa,flag,value,neighbors,neighbor_value,note
 2026-12-08,500761,LYNX,RAWS,AK01W,hot,19.0,8,0.4,max temp much warmer than neighbors
 2026-12-08,500942,RABBIT CREEK,RAWS,AK13,hot,39.0,8,28.9,max temp much warmer than neighbors
 2026-12-08,ASOS-PACI,Chalkyitsik,ASOS,AK02,cold,0.0,3,9.7,max temp much colder than neighbors
-2026-12-08,ASOS-PASK,Selawik,ASOS,AK04,hot,11.0,4,0.8,max temp much warmer than neighbors
-2026-12-08,ASOS-PAVE,Venetie,ASOS,AK02,hot,18.0,3,9.7,max temp much warmer than neighbors
+2026-12-08,ASOS-PADG,Red Dog,ASOS,AK04,cold,-2.2,3,8.2,max temp much colder than neighbors
+2026-12-08,ASOS-PASK,Selawik,ASOS,AK04,hot,11.0,4,1.8,max temp much warmer than neighbors
+2026-12-08,ASOS-PAVE,Venetie,ASOS,AK02,hot,19.0,3,9.7,max temp much warmer than neighbors
+2026-12-09,500723,CATHEDRAL,RAWS,AK01E,bad_rain,17.8,0,,impossible rain total
+2026-12-09,500740,CARIBOU PEAK,RAWS,AK01W,hot,22.0,8,0.3,max temp much warmer than neighbors
+2026-12-09,500760,BRIGADIER,RAWS,AK01W,hot,15.0,8,1.6,max temp much warmer than neighbors
+2026-12-09,500942,RABBIT CREEK,RAWS,AK13,hot,32.0,8,20.2,max temp much warmer than neighbors
+2026-12-09,500971,WILLOW,RAWS,AK11,cold,11.0,8,24.7,max temp much colder than neighbors
+2026-12-09,ASOS-PAKW,Klawock (Asos),ASOS,AK17,missed,0.0,3,1.65,no rain while most neighbors got rain
