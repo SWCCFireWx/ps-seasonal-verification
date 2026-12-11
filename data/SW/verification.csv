@@ -2701,7 +2701,7 @@ issue_month,lead,valid_month,psa,forecast,obs_fires,obs_acres,normal_years,norma
 2026-08,4,2026-11,SW14N,Normal,0,0,2016-2025,0;0;0;0;0;2;0;0;0;1,0.3,0.0,0.0,Normal,1.0,0.741,Normal,99,0,0,Normal,0,0.1,0.0,0.0,Normal,30,0,0.0,Below,-0.25,4,Normal,Correct,provisional
 2026-12,1,2026-12,SW01,Below,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,,,,,0.0,3,Normal,One category off,in progress
 2026-12,1,2026-12,SW02,Normal,0,0,2016-2025,0;0;0;0;1;0;0;0;1;0,0.2,0.0,0.0,Normal,1.0,0.819,Normal,104,0,0,Normal,0,0.1,0.0,0.0,Normal,,,,,0.0,3,Normal,Correct,in progress
-2026-12,1,2026-12,SW03,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,,,,,0.0,3,Normal,Correct,in progress
+2026-12,1,2026-12,SW03,Normal,1,100,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,0.0,1.0,Normal,0,0,0,Above,0,0.0,0.0,0.0,Normal,,,,,0.33,3,Above,Correct,in progress
 2026-12,1,2026-12,SW04,Below,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,,,,,0.0,3,Normal,One category off,in progress
 2026-12,1,2026-12,SW05,Below,0,0,2016-2025,0;0;0;0;0;0;0;0;1;0,0.1,0.0,0.0,Normal,1.0,0.905,Normal,835,0,0,Normal,0,0.1,0.0,0.0,Normal,,,,,0.0,3,Normal,One category off,in progress
 2026-12,1,2026-12,SW06N,Normal,0,0,2016-2025,0;0;0;0;1;0;0;0;0;0,0.1,0.0,0.0,Normal,1.0,0.905,Normal,16,0,0,Normal,0,0.0,0.0,0.0,Normal,,,,,0.0,3,Normal,Correct,in progress
@@ -2716,7 +2716,7 @@ issue_month,lead,valid_month,psa,forecast,obs_fires,obs_acres,normal_years,norma
 2026-12,1,2026-12,SW14N,Normal,0,0,2016-2025,0;0;0;0;0;3;0;0;0;0,0.3,0.0,0.0,Normal,1.0,0.741,Normal,81,0,0,Normal,0,0.1,0.0,0.0,Normal,,,,,0.0,3,Normal,Correct,in progress
 2026-11,2,2026-12,SW01,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,,,,,0.0,3,Normal,Correct,in progress
 2026-11,2,2026-12,SW02,Normal,0,0,2016-2025,0;0;0;0;1;0;0;0;1;0,0.2,0.0,0.0,Normal,1.0,0.819,Normal,104,0,0,Normal,0,0.1,0.0,0.0,Normal,,,,,0.0,3,Normal,Correct,in progress
-2026-11,2,2026-12,SW03,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,,,,,0.0,3,Normal,Correct,in progress
+2026-11,2,2026-12,SW03,Normal,1,100,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,0.0,1.0,Normal,0,0,0,Above,0,0.0,0.0,0.0,Normal,,,,,0.33,3,Above,Correct,in progress
 2026-11,2,2026-12,SW04,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,,,,,0.0,3,Normal,Correct,in progress
 2026-11,2,2026-12,SW05,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;1;0,0.1,0.0,0.0,Normal,1.0,0.905,Normal,835,0,0,Normal,0,0.1,0.0,0.0,Normal,,,,,0.0,3,Normal,Correct,in progress
 2026-11,2,2026-12,SW06N,Normal,0,0,2016-2025,0;0;0;0;1;0;0;0;0;0,0.1,0.0,0.0,Normal,1.0,0.905,Normal,16,0,0,Normal,0,0.0,0.0,0.0,Normal,,,,,0.0,3,Normal,Correct,in progress
@@ -2731,7 +2731,7 @@ issue_month,lead,valid_month,psa,forecast,obs_fires,obs_acres,normal_years,norma
 2026-11,2,2026-12,SW14N,Normal,0,0,2016-2025,0;0;0;0;0;3;0;0;0;0,0.3,0.0,0.0,Normal,1.0,0.741,Normal,81,0,0,Normal,0,0.1,0.0,0.0,Normal,,,,,0.0,3,Normal,Correct,in progress
 2026-09,4,2026-12,SW01,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,,,,,0.0,3,Normal,Correct,in progress
 2026-09,4,2026-12,SW02,Normal,0,0,2016-2025,0;0;0;0;1;0;0;0;1;0,0.2,0.0,0.0,Normal,1.0,0.819,Normal,104,0,0,Normal,0,0.1,0.0,0.0,Normal,,,,,0.0,3,Normal,Correct,in progress
-2026-09,4,2026-12,SW03,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,,,,,0.0,3,Normal,Correct,in progress
+2026-09,4,2026-12,SW03,Normal,1,100,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,0.0,1.0,Normal,0,0,0,Above,0,0.0,0.0,0.0,Normal,,,,,0.33,3,Above,Correct,in progress
 2026-09,4,2026-12,SW04,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;0;0,0.0,0.0,0.0,Normal,1.0,1.0,Normal,0,0,0,Normal,0,0.0,0.0,0.0,Normal,,,,,0.0,3,Normal,Correct,in progress
 2026-09,4,2026-12,SW05,Normal,0,0,2016-2025,0;0;0;0;0;0;0;0;1;0,0.1,0.0,0.0,Normal,1.0,0.905,Normal,835,0,0,Normal,0,0.1,0.0,0.0,Normal,,,,,0.0,3,Normal,Correct,in progress
 2026-09,4,2026-12,SW06N,Normal,0,0,2016-2025,0;0;0;0;1;0;0;0;0;0,0.1,0.0,0.0,Normal,1.0,0.905,Normal,16,0,0,Normal,0,0.0,0.0,0.0,Normal,,,,,0.0,3,Normal,Correct,in progress

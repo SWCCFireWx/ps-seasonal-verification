@@ -18765,9 +18765,18 @@ date,station_id,name,type,psa,flag,value,neighbors,neighbor_value,note
 2026-12-09,159801,YELLOW CREEK,RAWS,SA27,hot,123.0,8,50.5,max temp much warmer than neighbors
 2026-12-09,80202,NAVAL LIVE OAKS,RAWS,SA47,hot,68.0,8,57.8,max temp much warmer than neighbors
 2026-12-09,82201,SANBORN,RAWS,SA47,bad_rain,60.34,0,,impossible rain total
-2026-12-09,ASOS-42A,Melbourne,ASOS,SA17B,cold,41.0,7,60.0,max temp much colder than neighbors
+2026-12-09,ASOS-42A,Melbourne,ASOS,SA17B,cold,41.0,7,60.2,max temp much colder than neighbors
 2026-12-09,ASOS-ABY,Albany Municipal,ASOS,SA41,missed,0.0,8,0.64,no rain while most neighbors got rain
 2026-12-09,ASOS-FFA,Kill_Devil_Hills,ASOS,SA34,hot,78.0,8,56.6,max temp much warmer than neighbors
 2026-12-09,ASOS-M25,Mayfield,ASOS,SA26,cold,42.6,8,54.3,max temp much colder than neighbors
+2026-12-09,ASOS-MRF,Marfa,ASOS,SA08,cold,30.0,4,59.2,max temp much colder than neighbors
 2026-12-09,ASOS-ONX,Currituck,ASOS,SA34,hot,78.6,8,55.5,max temp much warmer than neighbors
 2026-12-09,ASOS-ORK,North Little Rock,ASOS,SA18,cold,50.0,8,59.0,max temp much colder than neighbors
+2026-12-10,55522220,BLACKWATER FORESTRY CNTR,RAWS,SA47,rain_alone,0.67,8,0.01,rain no neighbor saw
+2026-12-10,80202,NAVAL LIVE OAKS,RAWS,SA47,hot,87.0,8,63.9,max temp much warmer than neighbors
+2026-12-10,ASOS-FFA,Kill_Devil_Hills,ASOS,SA34,hot,78.0,8,50.0,max temp much warmer than neighbors
+2026-12-10,ASOS-LHW,Ft Stewart/Wright,ASOS,SA46,missed,0.0,8,0.61,no rain while most neighbors got rain
+2026-12-10,ASOS-ONX,Currituck,ASOS,SA34,hot,78.6,8,50.5,max temp much warmer than neighbors
+2026-12-10,ASOS-PVG,Norfolk/Hampton Roads,ASOS,SA30,bad_rain,50.0,0,,impossible rain total
+2026-12-10,ASOS-RND,Randolph Afb,ASOS,SA14,hot,109.0,8,70.7,max temp much warmer than neighbors
+2026-12-10,ASOS-T89,Castroville,ASOS,SA14,cold,64.4,8,72.7,max temp much colder than neighbors
