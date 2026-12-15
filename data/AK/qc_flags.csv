@@ -5883,3 +5883,6 @@ date,station_id,name,type,psa,flag,value,neighbors,neighbor_value,note
 2026-12-12,500761,LYNX,RAWS,AK01W,hot,32.0,8,20.5,max temp much warmer than neighbors
 2026-12-12,ASOS-PADM,Marshall,ASOS,AK07,hot,30.2,4,21.0,max temp much warmer than neighbors
 2026-12-12,ASOS-PAVE,Venetie,ASOS,AK02,hot,21.0,3,12.7,max temp much warmer than neighbors
+2026-12-14,ASOS-PADM,Marshall,ASOS,AK07,cold,4.0,3,12.2,max temp much colder than neighbors
+2026-12-14,ASOS-PAIL,Iliamna Arpt (Asos),ASOS,AK10,cold,4.0,5,14.8,max temp much colder than neighbors
+2026-12-14,ASOS-PFKK,Kokhanok,ASOS,AK10,hot,15.0,3,4.9,max temp much warmer than neighbors
