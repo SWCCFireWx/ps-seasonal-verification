@@ -1127,27 +1127,27 @@ month,psa,days,stations,raws,asos,precip_in,precip_stations,precip_normal_in,pre
 2026-11,EA22,30,23,5,18,3.92,18,3.89,87,54.3,73.0,7.0,18,54.4,11.4,21.19,30,0,9.6,15.51,1,"Bar Habor (1 cold day, 2 rain flags)",yes
 2026-11,EA23,30,73,14,59,4.67,56,3.48,131,58.1,73.0,5.7,58,51.0,15.8,23.11,30,0,12.5,16.3,7,"Nantucket Memorial (reads dry); Block Island (Awos) (2 rain flags); Monticello (1 cold day, 2 rain flags); Pittsfield Muni (1 cold day); Provincetown (Awos) (1 rain flag); Chester (1 hot day); Newburgh/Stewart (1 hot day)",yes
 2026-11,EA24,30,79,18,61,4.39,40,3.16,126,61.0,74.25,4.9,58,47.9,16.1,21.95,30,0,13.0,15.81,10,"POWELLVILLE (1 rain flag); HOPEWELL (1 rain flag); Leonardtown (5 rain flags); Phillips Aaf/Aberdn (1 rain flag); Harrisburg/Capital (reads dry); Annapolis (1 cold day); West Chester (1 cold day); Pottstown Limerick Airport (reads dry, 2 rain flags); Somerville (1 rain flag); South Jersey Regional Airport (reads dry, 3 rain flags)",yes
-2026-12,EA01,15,43,17,26,0.11,22,0.36,,35.8,47.3,11.0,26,61.8,16.2,19.5,15,0,11.1,16.75,3,Crane Lake (1 cold day); Fosston (2 hot days); Hallock (1 cold day),15 of 31 days
-2026-12,EA02,15,73,6,67,0.56,18,0.48,,41.8,57.2,11.0,65,62.5,15.3,20.09,15,0,11.7,16.86,1,Wadena Muni (runs cold),15 of 31 days
-2026-12,EA03,15,35,17,18,0.23,18,0.75,,36.7,47.0,9.3,18,62.0,12.2,14.89,15,0,9.6,13.59,2,Grand Marais/Coo (2 hot days); Cloquet (1 cold day),15 of 31 days
-2026-12,EA04,15,50,24,26,0.92,23,0.62,,38.5,46.8,9.6,26,61.1,13.8,17.9,15,0,10.8,13.22,5,"WAKEFIELD (reads dry, 1 rain flag); PELKIE (reads dry, 1 rain flag); LAKE MARY (reads dry, 1 rain flag); LA BRANCHE (reads dry); Manitowish Waters (1 cold day)",15 of 31 days
-2026-12,EA05,15,67,17,50,0.76,35,0.69,,43.8,53.0,10.3,49,59.3,16.3,22.55,15,0,12.5,16.98,1,Juneau (9 rain flags),15 of 31 days
-2026-12,EA06,15,25,11,14,1.11,10,1.15,,41.9,49.0,8.5,14,65.8,9.4,13.07,15,0,7.2,12.4,2,"SPINCICH LAKE (reads dry, 1 rain flag); RUDYARD (reads dry, 1 rain flag)",15 of 31 days
-2026-12,EA07,15,32,13,19,1.73,9,0.95,,44.3,52.0,8.9,19,63.2,12.8,17.69,15,0,9.8,14.99,10,"INDIAN RIVER (reads dry, 1 rain flag); ATLANTA (reads dry, 1 rain flag); GRAYLING (reads dry, 1 rain flag); BARTON CITY (reads dry); EVART (reads dry, 1 rain flag); ROSCOMMON (reads dry, 1 rain flag); BALDWIN (reads wet); LEOTA (reads dry, 1 rain flag); Houghton Lake (reads wet); Manistee (1 cold day)",15 of 31 days
-2026-12,EA08,15,35,3,32,1.17,12,0.94,,47.7,60.1,9.8,32,63.2,10.1,15.37,15,0,9.0,15.43,2,"PLAINWELL (reads dry, 1 rain flag); South Haven (1 cold day)",15 of 31 days
-2026-12,EA09,15,51,5,46,1.18,17,0.79,,49.9,60.8,10.0,44,57.1,12.5,18.47,15,0,11.2,16.46,3,"STEPHENS STATE FOREST (reads dry, 1 rain flag); Cameron (1 cold day); Booneville (runs hot)",15 of 31 days
-2026-12,EA10,15,61,4,57,1.31,27,0.96,,48.3,60.8,9.0,57,61.1,11.3,16.38,15,0,10.7,15.59,2,Clinton (1 cold day); Rantoul (1 cold day),15 of 31 days
-2026-12,EA11,15,52,2,50,1.65,15,1.15,,50.0,64.6,9.3,47,63.3,7.6,14.45,15,0,7.6,15.31,1,Marion (runs hot),15 of 31 days
-2026-12,EA12,15,18,7,11,2.77,11,1.16,,55.2,68.0,6.4,10,49.1,15.8,21.06,15,0,13.2,18.0,0,,15 of 31 days
-2026-12,EA13,15,28,12,16,1.83,19,1.32,,55.7,67.0,7.5,15,52.1,13.8,18.68,15,0,11.6,16.54,0,,15 of 31 days
-2026-12,EA14,15,31,6,25,3.33,13,1.58,,53.8,67.6,6.9,25,62.9,7.3,14.39,15,0,6.8,14.34,3,DIXON SPRINGS (1 rain flag); Mount Vernon (1 cold day); Olney-Noble (1 cold day),15 of 31 days
-2026-12,EA15,15,59,0,59,2.07,23,1.15,,50.7,61.0,8.9,59,64.7,,,0,,,,5,Akron (1 hot day); Wooster (1 cold day); Findlay (2 cold days); Hamilton (1 cold day); Ravenna (1 hot day),15 of 31 days
-2026-12,EA16,15,32,11,21,1.74,22,1.4,,54.9,64.5,9.5,21,57.8,11.8,16.73,15,0,9.9,14.37,1,Washington County (1 cold day),15 of 31 days
-2026-12,EA17,15,32,14,18,1.79,21,1.64,,53.8,64.0,9.3,18,53.8,13.5,18.14,15,0,11.1,14.07,1,Bluefield/Mercer Co (1 hot day),15 of 31 days
-2026-12,EA18,15,39,8,31,1.66,27,1.48,,50.4,59.0,10.7,29,58.9,11.3,16.63,15,0,9.4,13.86,7,Dunkirk Airport (1 cold day); Dansville Municipal (1 cold day); Franklin(Awos) (1 cold day); Batavia (1 cold day); Niagara Falls Intl (1 cold day); Ithaca (reads dry); Jamestown (Awos) (1 cold day),15 of 31 days
-2026-12,EA19,15,32,16,16,2.18,21,1.45,,50.7,59.0,9.9,16,57.1,14.1,16.98,15,0,11.2,13.22,1,Williamsport (1 cold day),15 of 31 days
-2026-12,EA20,15,13,1,12,0.99,9,1.57,,48.0,61.0,11.7,12,57.7,15.7,20.19,15,0,13.1,16.66,0,,15 of 31 days
-2026-12,EA21,15,35,9,26,1.52,24,1.52,,44.4,60.4,9.2,26,54.5,13.3,17.04,15,0,10.4,12.91,6,"WHITE MTN NF (1 cold day); Berlin Municipal (1 cold day, 1 rain flag); Lyndonville (reads dry, 1 rain flag); Newport (reads dry, 1 rain flag); Highgate (reads dry); Rutland State(Awos) (reads dry)",15 of 31 days
-2026-12,EA22,15,23,5,18,2.42,18,1.94,,47.2,59.0,8.5,18,53.8,10.4,14.7,15,0,10.3,12.4,1,"Laconia (1 cold day, 1 rain flag)",15 of 31 days
-2026-12,EA23,15,73,14,59,2.7,57,2.0,,53.6,66.0,8.9,58,52.7,14.7,18.45,15,0,11.8,14.32,5,Westfield/Barnes (1 cold day); Chicopee/Westover (1 cold day); Monticello (2 cold days); Poughkeepsie (reads dry); Provincetown (Awos) (1 cold day),15 of 31 days
-2026-12,EA24,15,79,18,61,2.7,40,1.81,,56.6,67.0,8.4,57,54.0,13.1,16.11,15,0,11.0,14.34,8,"CATOCTIN MOUNTAIN (2 rain flags); Leonardtown (14 rain flags); Harrisburg/Capital (reads dry); Easton (1 rain flag); Frederick Muni Apt (1 hot day); Pottstown Limerick Airport (reads dry, 1 rain flag); Somerville (1 rain flag); South Jersey Regional Airport (3 rain flags)",15 of 31 days
+2026-12,EA01,16,43,17,26,0.11,22,0.38,,35.6,47.3,11.0,26,62.2,16.2,19.5,15,0,11.1,16.75,3,Crane Lake (1 cold day); Fosston (2 hot days); Hallock (1 cold day),16 of 31 days
+2026-12,EA02,16,73,6,67,0.63,18,0.52,,41.3,57.2,10.6,65,62.8,15.3,20.09,15,0,11.7,16.86,1,Wadena Muni (runs cold),16 of 31 days
+2026-12,EA03,16,35,17,18,0.23,18,0.8,,36.2,47.0,9.0,18,62.6,12.2,14.89,15,0,9.6,13.59,2,Grand Marais/Coo (2 hot days); Cloquet (1 cold day),16 of 31 days
+2026-12,EA04,16,50,24,26,0.92,23,0.67,,37.8,46.8,9.2,26,60.2,13.8,17.9,15,0,10.8,13.22,5,"WAKEFIELD (reads dry, 1 rain flag); PELKIE (reads dry, 1 rain flag); LAKE MARY (reads dry, 1 rain flag); LA BRANCHE (reads dry); Manitowish Waters (1 cold day)",16 of 31 days
+2026-12,EA05,16,67,17,50,0.77,35,0.73,,43.0,53.0,9.8,49,58.3,16.3,22.55,15,0,12.5,16.98,1,Juneau (9 rain flags),16 of 31 days
+2026-12,EA06,16,25,11,14,1.11,10,1.23,,41.2,49.0,8.1,14,64.9,9.4,13.07,15,0,7.2,12.4,2,"SPINCICH LAKE (reads dry, 1 rain flag); RUDYARD (reads dry, 1 rain flag)",16 of 31 days
+2026-12,EA07,16,32,13,19,1.73,9,1.0,,43.7,52.0,8.5,19,62.3,12.8,17.69,15,0,9.8,14.99,10,"INDIAN RIVER (reads dry, 1 rain flag); ATLANTA (reads dry, 1 rain flag); GRAYLING (reads dry, 1 rain flag); BARTON CITY (reads dry); EVART (reads dry, 1 rain flag); ROSCOMMON (reads dry, 1 rain flag); BALDWIN (reads wet); LEOTA (reads dry, 1 rain flag); Houghton Lake (reads wet); Manistee (1 cold day)",16 of 31 days
+2026-12,EA08,16,35,3,32,1.17,12,1.0,,46.7,60.1,8.9,32,63.4,10.1,15.37,15,0,9.0,15.43,2,"PLAINWELL (reads dry, 1 rain flag); South Haven (1 cold day)",16 of 31 days
+2026-12,EA09,16,51,5,46,1.19,17,0.83,,49.3,60.8,9.5,44,57.0,12.5,18.47,15,0,11.2,16.46,3,"STEPHENS STATE FOREST (reads dry, 1 rain flag); Cameron (1 cold day); Booneville (runs hot)",16 of 31 days
+2026-12,EA10,16,61,4,57,1.31,27,1.02,,47.5,60.8,8.4,57,60.5,11.3,16.38,15,0,10.7,15.59,2,Clinton (1 cold day); Rantoul (1 cold day),16 of 31 days
+2026-12,EA11,16,52,2,50,1.65,15,1.22,,48.8,64.6,8.4,47,63.0,7.6,14.45,15,0,7.6,15.31,1,Marion (runs hot),16 of 31 days
+2026-12,EA12,16,18,7,11,2.77,11,1.23,,54.9,68.0,6.3,10,48.5,15.8,21.06,15,0,13.2,18.0,0,,16 of 31 days
+2026-12,EA13,16,28,12,16,1.83,19,1.41,,55.3,67.0,7.1,15,52.1,13.8,18.68,15,0,11.6,16.54,0,,16 of 31 days
+2026-12,EA14,16,31,6,25,3.33,13,1.67,,53.0,67.6,6.3,25,62.6,7.3,14.39,15,0,6.8,14.34,3,DIXON SPRINGS (1 rain flag); Mount Vernon (1 cold day); Olney-Noble (1 cold day),16 of 31 days
+2026-12,EA15,16,59,0,59,2.07,23,1.23,,49.7,61.0,8.0,59,64.4,,,0,,,,5,Akron (1 hot day); Wooster (1 cold day); Findlay (2 cold days); Hamilton (1 cold day); Ravenna (1 hot day),16 of 31 days
+2026-12,EA16,16,32,11,21,1.76,22,1.48,,53.7,64.5,8.4,21,58.2,11.8,16.73,15,0,9.9,14.37,1,Washington County (1 cold day),16 of 31 days
+2026-12,EA17,16,32,14,18,1.79,21,1.74,,52.6,64.0,8.1,18,54.2,13.5,18.14,15,0,11.1,14.07,1,Bluefield/Mercer Co (1 hot day),16 of 31 days
+2026-12,EA18,16,39,8,31,1.66,27,1.57,,49.5,59.0,9.9,29,59.3,11.3,16.63,15,0,9.4,13.86,7,Dunkirk Airport (1 cold day); Dansville Municipal (1 cold day); Franklin(Awos) (1 cold day); Batavia (1 cold day); Niagara Falls Intl (1 cold day); Ithaca (reads dry); Jamestown (Awos) (1 cold day),16 of 31 days
+2026-12,EA19,16,32,16,16,2.2,20,1.53,,50.0,59.0,9.3,16,57.3,14.1,16.98,15,0,11.2,13.22,2,ALBANY PINE BUSH (reads dry); Williamsport (1 cold day),16 of 31 days
+2026-12,EA20,16,13,1,12,1.1,9,1.67,,47.3,61.0,11.2,12,58.2,15.7,20.19,15,0,13.1,16.66,0,,16 of 31 days
+2026-12,EA21,16,35,9,26,1.83,24,1.61,,44.4,60.4,9.6,26,56.2,13.3,17.04,15,0,10.4,12.91,6,"WHITE MTN NF (1 cold day); Berlin Municipal (1 cold day, 1 rain flag); Lyndonville (reads dry, 1 rain flag); Newport (reads dry, 1 rain flag); Highgate (reads dry); Rutland State(Awos) (reads dry)",16 of 31 days
+2026-12,EA22,16,23,5,18,3.07,18,2.05,,47.7,59.0,9.1,18,55.5,10.4,14.7,15,0,10.3,12.4,1,"Laconia (1 cold day, 1 rain flag)",16 of 31 days
+2026-12,EA23,16,73,14,59,2.86,57,2.13,,53.7,66.0,9.1,58,53.1,14.7,18.45,15,0,11.8,14.32,5,Westfield/Barnes (1 cold day); Chicopee/Westover (1 cold day); Monticello (2 cold days); Poughkeepsie (reads dry); Provincetown (Awos) (1 cold day),16 of 31 days
+2026-12,EA24,16,79,18,61,2.7,40,1.92,,56.0,67.0,8.0,57,53.5,13.1,16.11,15,0,11.0,14.34,8,"CATOCTIN MOUNTAIN (2 rain flags); Leonardtown (15 rain flags); Harrisburg/Capital (reads dry); Easton (1 rain flag); Frederick Muni Apt (1 hot day); Pottstown Limerick Airport (reads dry, 1 rain flag); Somerville (1 rain flag); South Jersey Regional Airport (3 rain flags)",16 of 31 days

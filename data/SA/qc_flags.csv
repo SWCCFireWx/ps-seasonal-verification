@@ -18846,14 +18846,20 @@ date,station_id,name,type,psa,flag,value,neighbors,neighbor_value,note
 2026-12-15,80202,NAVAL LIVE OAKS,RAWS,SA47,hot,76.0,8,55.2,max temp much warmer than neighbors
 2026-12-15,ASOS-ABY,Albany Municipal,ASOS,SA41,cold,55.0,8,65.4,max temp much colder than neighbors
 2026-12-15,ASOS-AGR,Macgill Afb,ASOS,SA49,missed,0.0,7,2.01,no rain while most neighbors got rain
-2026-12-15,ASOS-ALI,Alice Intl Airport,ASOS,SA14,cold,38.0,8,62.1,max temp much colder than neighbors
+2026-12-15,ASOS-ALI,Alice Intl Airport,ASOS,SA14,cold,39.0,8,62.1,max temp much colder than neighbors
 2026-12-15,ASOS-CFD,Brazos,ASOS,SA12,cold,39.2,8,57.2,max temp much colder than neighbors
 2026-12-15,ASOS-COF,Patrick Afb/Cocoa B,ASOS,SA49,hot,78.8,8,69.2,max temp much warmer than neighbors
 2026-12-15,ASOS-FFA,Kill_Devil_Hills,ASOS,SA34,hot,78.0,8,67.0,max temp much warmer than neighbors
 2026-12-15,ASOS-INF,Inverness,ASOS,SA49,cold,59.0,8,67.9,max temp much colder than neighbors
 2026-12-15,ASOS-ISM,Kissimmee Muni Airport/Orlando,ASOS,SA49,missed,0.0,8,1.48,no rain while most neighbors got rain
 2026-12-15,ASOS-LAL,Lakeland Regional,ASOS,SA49,hot,81.0,8,68.0,max temp much warmer than neighbors
+2026-12-15,ASOS-MRF,Marfa,ASOS,SA08,cold,29.0,4,53.2,max temp much colder than neighbors
 2026-12-15,ASOS-NQA,Memphis Nas,ASOS,SA24,cold,33.8,8,45.1,max temp much colder than neighbors
 2026-12-15,ASOS-OCW,Washington/Warren,ASOS,SA34,wet,4.45,8,0.1,far more rain than any neighbor
 2026-12-15,ASOS-ONX,Currituck,ASOS,SA34,hot,78.6,8,68.0,max temp much warmer than neighbors
 2026-12-15,ASOS-PVG,Norfolk/Hampton Roads,ASOS,SA30,rain_alone,10.0,8,0.03,rain no neighbor saw
+2026-12-16,ASOS-DRT,Del Rio Intl (Aut),ASOS,SA09,cold,42.0,3,69.3,max temp much colder than neighbors
+2026-12-16,ASOS-FFA,Kill_Devil_Hills,ASOS,SA34,hot,78.0,5,64.0,max temp much warmer than neighbors
+2026-12-16,ASOS-FIN,Bunnell,ASOS,SA49,rain_alone,0.54,3,0.0,rain no neighbor saw
+2026-12-16,ASOS-ONX,Currituck,ASOS,SA34,hot,78.6,8,64.0,max temp much warmer than neighbors
+2026-12-16,ASOS-SVN,Hunter (Aaf),ASOS,SA46,hot,62.0,7,53.8,max temp much warmer than neighbors
