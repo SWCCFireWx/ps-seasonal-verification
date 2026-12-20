@@ -8533,3 +8533,7 @@ date,station_id,name,type,psa,flag,value,neighbors,neighbor_value,note
 2026-12-15,44722,BLACKROCK,RAWS,SC03,hot,57.0,8,48.2,max temp much warmer than neighbors
 2026-12-17,ASOS-O22,Columbia,ASOS,SC04,hot,59.0,3,49.9,max temp much warmer than neighbors
 2026-12-18,ASOS-HJO,Hanford,ASOS,SC05,cold,47.0,7,55.6,max temp much colder than neighbors
+2026-12-19,44602,KETTLEMAN HILLS,RAWS,SC05,cold,52.0,8,68.5,max temp much colder than neighbors
+2026-12-19,45225,TEPUSQUET,RAWS,SC09,hot,80.0,8,69.4,max temp much warmer than neighbors
+2026-12-19,45447,LEO CARRILLO,RAWS,SC08,cold,73.0,8,81.5,max temp much colder than neighbors
+2026-12-19,ASOS-NFG,Camp Pendleton Mcas,ASOS,SC08,cold,53.0,8,79.4,max temp much colder than neighbors
