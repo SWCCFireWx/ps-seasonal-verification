@@ -2631,59 +2631,59 @@ month,psa,days,stations,raws,asos,precip_in,precip_stations,precip_normal_in,pre
 2026-11,SA49,30,42,7,35,7.98,20,1.73,365,76.1,87.0,-1.5,34,64.0,8.9,19.49,30,0,8.0,15.2,4,Macgill Afb (2 rain flags); Brooksville (Asos) (1 hot day); Kissimmee Muni Airport/Orlando (3 rain flags); Valkaria (2 rain flags),yes
 2026-11,SA50,30,46,14,32,10.01,29,2.95,461,80.8,86.0,-0.6,29,63.0,12.7,19.34,30,0,11.5,17.18,8,HONEYMOON RAWS (1 rain flag); MILES CITY RAWS (1 rain flag); RACCOON POINT RAWS (2 rain flags); West Palm Beach (reads dry); Fort Myers/Page Fld (1 rain flag); Miami Intl Airport (1 rain flag); Marco Island (2 rain flags); Miami/Kendall-Tamia (4 rain flags),yes
 2026-11,SA52A,30,11,5,6,2.27,6,7.12,50,89.0,91.0,2.5,5,61.9,18.6,21.42,30,0,15.5,18.85,3,MARICAO (1 cold day); CAMP SANTIAGO (1 rain flag); San Juan (1 rain flag),yes
-2026-12,SA01,19,16,5,11,0.43,9,0.39,,55.7,69.0,4.0,10,34.9,24.8,30.23,15,0,22.9,32.47,0,,19 of 31 days
-2026-12,SA02,19,15,1,14,0.86,5,0.72,,57.2,69.8,5.1,14,38.9,21.9,25.73,15,0,22.7,31.31,1,Frederick (reads dry),19 of 31 days
-2026-12,SA03,19,26,1,25,1.65,7,0.95,,57.8,71.0,5.4,24,40.9,16.0,21.2,15,0,16.6,27.8,1,Shawnee Muni Airport (1 rain flag),19 of 31 days
-2026-12,SA04,19,5,0,5,0.6,1,0.46,,56.3,71.0,1.1,5,33.2,,,0,,,,0,,19 of 31 days
-2026-12,SA05,19,17,4,13,0.53,11,1.02,,62.6,75.4,3.5,12,33.4,24.8,29.09,15,0,21.5,31.4,2,Breckenridge (4 cold days); Cisco (reads dry),19 of 31 days
-2026-12,SA06,19,29,4,25,0.7,22,1.71,,64.7,82.0,5.6,24,37.2,22.4,28.01,15,0,18.7,28.58,4,Dallas/Addison Arpt (reads dry); Cleburne (reads dry); Fort Worth - Spinks (reads dry); Gainesville (reads dry),19 of 31 days
-2026-12,SA07,19,24,9,15,1.3,16,2.42,,64.8,81.0,5.4,14,42.0,15.0,22.95,16,0,13.2,19.02,2,Atlanta (1 rain flag); Greenville/Majors (reads dry),19 of 31 days
-2026-12,SA08,19,13,6,7,0.1,8,0.41,,61.3,76.0,-0.0,6,24.6,35.0,39.65,16,0,27.0,36.81,3,"ELEPHANT MTN WMA RAWS (1 hot day); Fabens (1 hot day, 1 cold day); Marfa (runs cold)",19 of 31 days
-2026-12,SA09,19,20,3,17,0.16,7,0.36,,62.0,75.0,1.5,17,30.4,25.0,30.57,17,0,21.2,29.89,2,MIDLAND (4 hot days); Del Rio Intl (Aut) (1 cold day),19 of 31 days
-2026-12,SA10,19,21,8,13,0.19,10,0.63,,65.8,79.15,3.6,12,34.6,22.4,27.01,17,0,18.7,26.45,0,,19 of 31 days
-2026-12,SA11,19,50,19,31,0.27,34,1.61,,68.5,84.0,4.9,31,39.7,18.5,22.26,17,0,16.4,20.4,2,Hillsboro (1 cold day); Lago Vista (1 cold day),19 of 31 days
-2026-12,SA12,19,30,14,16,3.21,19,2.55,,66.6,83.0,3.7,16,52.5,9.6,18.82,16,0,9.5,14.64,3,"KIRBYVILLE, TX (1 rain flag); Brazos (2 cold days); Crocket (1 rain flag)",19 of 31 days
-2026-12,SA13,19,21,4,17,1.46,13,2.53,,68.7,83.0,1.9,17,54.7,8.1,14.86,17,0,10.3,16.81,0,,19 of 31 days
-2026-12,SA14,19,25,3,22,0.01,8,0.75,,71.3,85.0,3.8,22,38.2,19.2,22.86,16,0,16.7,21.77,3,"Alice Intl Airport (2 cold days); Randolph Afb (1 hot day, 1 cold day); Castroville (1 hot day, 2 cold days)",19 of 31 days
-2026-12,SA15,19,19,3,16,0.21,9,0.88,,72.1,83.0,2.3,16,53.6,10.6,15.1,17,0,11.3,15.52,0,,19 of 31 days
-2026-12,SA16,19,10,4,6,0.1,5,0.65,,74.9,87.0,2.1,6,45.9,17.2,20.82,15,0,14.6,17.55,0,,19 of 31 days
-2026-12,SA17A,19,20,3,17,2.37,6,1.73,,58.9,71.0,6.1,15,42.2,15.8,23.03,17,0,14.4,20.22,2,Hugo (2 cold days); Tulsa/Lloyd Jones (reads dry),19 of 31 days
-2026-12,SA17B,19,31,12,19,3.04,26,2.14,,57.3,72.0,5.4,19,45.4,13.3,20.11,17,0,11.2,18.54,1,Melbourne (1 cold day),19 of 31 days
-2026-12,SA18,19,28,6,22,4.51,16,2.98,,59.7,76.0,5.7,22,47.7,12.6,21.95,16,0,10.4,15.68,8,"BLUFF CITY (1 rain flag); Arkadelphia (reads dry, 1 rain flag); Camden (1 rain flag); El Dorado/Goodwin (1 rain flag); Blytheville (4 rain flags); North Little Rock (1 cold day); Pine Bluff/Grider (reads dry, 2 rain flags); Searcy Muni Airport (M07) (1 rain flag)",19 of 31 days
-2026-12,SA19,19,34,7,27,5.74,15,3.08,,65.9,82.0,3.3,25,51.8,8.3,17.96,17,0,8.1,13.47,2,De Quincy (1 cold day); Sulphur (2 rain flags),19 of 31 days
-2026-12,SA20,19,6,2,4,4.5,2,2.68,,67.3,82.5,1.5,4,58.0,13.9,17.89,17,0,14.9,25.91,2,LACASSINE (1 rain flag); Abbeville (2 rain flags),19 of 31 days
-2026-12,SA21A,19,9,1,8,4.54,3,2.59,,67.4,83.0,2.0,8,56.6,0.8,4.02,15,0,1.4,6.14,1,BIG BRANCH NWR (reads dry),19 of 31 days
-2026-12,SA21B,19,8,4,4,4.45,6,2.5,,67.1,80.0,2.6,4,56.2,5.2,9.91,17,0,6.6,10.46,0,,19 of 31 days
-2026-12,SA21C,19,7,1,6,4.41,3,3.08,,66.6,80.6,1.8,6,56.6,7.0,11.4,15,0,7.6,10.64,1,Gulf Shores (1 hot day),19 of 31 days
-2026-12,SA22A,19,42,17,25,2.94,23,3.16,,63.7,79.0,3.0,24,54.2,7.1,13.12,16,0,7.8,11.27,5,"COVINGTON (2 rain flags); Golden Tri(Awos) (reads dry); Jackson/Hawkins Field (reads dry, 3 rain flags); Mccomb/Lewis Field (reads dry, 1 rain flag); Pine Belt Rgnl Awos (reads dry, 1 rain flag)",19 of 31 days
-2026-12,SA22B,19,3,0,3,0.0,1,2.85,,68.7,85.6,3.5,3,50.4,,,0,,,,0,,19 of 31 days
-2026-12,SA23,19,15,5,10,4.84,5,,,60.0,77.0,5.2,10,52.0,8.3,16.2,17,0,8.7,14.7,0,,19 of 31 days
-2026-12,SA24,19,25,8,17,4.22,11,3.28,,57.8,77.0,5.2,17,50.5,10.1,16.7,16,0,9.5,15.23,2,Memphis - General Dewitt Spain (2 rain flags); Memphis Nas (1 cold day),19 of 31 days
-2026-12,SA25,19,39,11,28,3.56,15,3.33,,57.0,73.4,4.7,28,53.0,8.9,16.2,17,0,8.3,12.35,1,Dayton (1 cold day),19 of 31 days
-2026-12,SA25B,19,17,7,10,3.0,9,2.81,,56.0,71.6,3.8,10,54.1,9.1,14.48,16,0,8.9,13.0,0,,19 of 31 days
-2026-12,SA26,19,33,4,29,3.51,10,2.55,,53.6,70.65,5.0,28,58.1,8.9,15.36,16,0,8.2,15.09,8,"Georgetown (3 rain flags); Danville (1 cold day); Henderson City (1 rain flag); Capital City Airport/Frankfort (reads dry, 3 rain flags); Fort Knox/Godman (1 rain flag); Mayfield (1 cold day); Owensboro/Daviess (1 rain flag); Sturgis (4 rain flags)",19 of 31 days
-2026-12,SA27,19,22,7,15,1.97,7,2.88,,54.4,70.0,5.4,15,53.0,13.1,18.81,16,0,11.1,13.97,3,"YELLOW CREEK (runs cold, 2 hot days); Monticello (reads dry, 2 rain flags); Jamestown (1 cold day)",19 of 31 days
-2026-12,SA28A,19,6,1,5,3.07,1,,,50.9,65.2,3.3,5,53.2,10.3,16.77,16,0,9.4,15.41,0,,19 of 31 days
-2026-12,SA28B,19,19,7,12,2.92,7,2.01,,52.9,70.0,4.8,12,50.4,14.4,19.0,16,0,10.4,13.89,1,GLENPED (1 cold day),19 of 31 days
-2026-12,SA29,19,32,4,28,2.42,8,2.21,,57.4,76.3,4.9,27,49.4,14.2,18.68,16,0,11.3,14.17,1,Bumpass (1 cold day),19 of 31 days
-2026-12,SA30,19,29,4,25,1.57,11,2.12,,58.6,76.0,5.0,24,50.5,9.4,13.26,16,0,8.6,11.25,1,Norfolk/Hampton Roads (1 rain flag),19 of 31 days
-2026-12,SA31A,19,25,16,9,5.44,17,2.49,,54.4,72.0,2.6,9,49.2,10.0,17.19,16,0,8.7,13.29,1,COW MOUNTAIN (1 rain flag),19 of 31 days
-2026-12,SA31B,19,7,4,3,5.33,4,,,56.2,73.4,4.2,3,51.1,9.3,16.54,16,0,9.3,13.29,0,,19 of 31 days
-2026-12,SA31C,19,9,2,7,4.09,5,2.71,,58.8,76.0,2.9,7,48.1,11.5,17.52,16,0,9.6,12.91,0,,19 of 31 days
-2026-12,SA32,19,39,11,28,2.4,14,2.01,,58.7,73.0,3.6,28,52.0,10.4,15.45,16,0,9.2,12.18,0,,19 of 31 days
-2026-12,SA33,19,23,5,18,2.19,8,1.79,,61.1,78.8,3.4,18,54.4,7.5,13.64,16,0,7.8,11.51,1,Roanoke Rapids (1 cold day),19 of 31 days
-2026-12,SA34,19,37,15,22,2.15,19,2.22,,62.5,76.0,3.0,20,57.0,5.7,10.55,16,0,6.8,10.25,6,"BUXTON (1 rain flag); Kill_Devil_Hills (runs hot); Smith_Field/Beaufort_(Asos) (reads dry); New_River_Mcas (1 hot day); Washington/Warren (1 cold day, 2 rain flags); Currituck (runs hot)",19 of 31 days
-2026-12,SA35,19,23,9,14,2.42,12,2.15,,62.0,78.0,3.8,14,51.6,9.0,14.92,16,0,8.4,11.49,0,,19 of 31 days
-2026-12,SA36,19,22,6,16,1.96,8,2.01,,64.3,81.0,3.6,16,53.3,8.6,14.39,15,0,8.2,11.57,0,,19 of 31 days
-2026-12,SA37,19,15,4,11,2.9,6,2.03,,65.6,80.6,2.9,10,60.7,5.5,9.62,16,0,6.6,10.62,0,,19 of 31 days
-2026-12,SA38,19,30,9,21,2.78,15,3.14,,60.4,78.8,4.2,20,53.2,6.4,11.44,17,0,6.9,11.01,1,Guntersville (1 cold day),19 of 31 days
-2026-12,SA39,19,28,8,20,2.91,13,2.94,,64.8,82.0,1.7,20,54.9,5.9,10.01,17,0,7.0,9.61,4,"SANDERS HILL (1 cold day); Auburn-Opelika Apt (reads dry, 1 rain flag); Shell Ahp (1 rain flag); Troy Municipal (reads dry)",19 of 31 days
-2026-12,SA40,19,32,6,26,3.39,8,2.66,,60.0,77.5,3.5,25,53.1,9.0,14.88,16,0,9.6,13.37,3,Lawrenceville (1 rain flag); Atlanta/Dekalb (1 rain flag); Marietta (1 rain flag),19 of 31 days
-2026-12,SA41,19,37,13,24,2.92,11,2.22,,64.5,81.0,3.3,23,52.9,8.0,13.61,16,0,8.6,12.49,4,"COCHRAN (runs hot); DYAR PASTURE (2 rain flags); Albany Municipal (1 cold day, 1 rain flag); Athens Municipal (2 rain flags)",19 of 31 days
-2026-12,SA42,19,41,14,27,4.38,12,1.87,,68.0,82.6,3.5,24,57.5,5.4,9.65,16,0,6.5,10.34,2,BAINBRIDGE (runs hot); Tifton (1 rain flag),19 of 31 days
-2026-12,SA46,19,10,5,5,3.75,5,1.96,,68.6,82.4,3.8,5,59.5,4.3,8.94,16,0,5.4,9.1,2,Ft Stewart/Wright (3 rain flags); Hunter (Aaf) (1 hot day),19 of 31 days
-2026-12,SA47,19,28,8,20,4.52,12,2.91,,67.8,81.0,1.3,20,58.9,3.1,8.94,16,0,3.9,9.24,4,"BLACKWATER FORESTRY CNTR (1 rain flag); NAVAL LIVE OAKS (runs hot, 1 rain flag); SANBORN (1 rain flag); ST. MARKS  (EAST) (1 cold day)",19 of 31 days
-2026-12,SA48,19,23,6,17,6.3,10,1.7,,70.9,84.2,1.5,16,62.9,4.1,9.3,16,0,5.0,9.7,1,Williston (1 cold day),19 of 31 days
-2026-12,SA49,19,42,7,35,4.75,19,1.51,,75.4,86.0,1.6,34,63.5,7.6,13.29,16,0,7.3,11.81,10,"Macgill Afb (2 rain flags); Patrick Afb/Cocoa B (1 hot day); Bunnell (1 rain flag); Inverness (1 cold day); Kissimmee Muni Airport/Orlando (2 rain flags); Lakeland Regional (1 hot day); Plant City (reads dry, 1 cold day); Tampa/Knight (4 rain flags); Vandenberg Airport/Tampa (2 rain flags); Valkaria (reads dry)",19 of 31 days
-2026-12,SA50,19,46,14,32,4.57,29,1.5,,80.6,86.0,2.4,30,64.0,13.2,19.73,16,0,11.8,17.0,2,Naples Municipal (1 rain flag); LOXAHATCHEE (1 rain flag),19 of 31 days
-2026-12,SA52A,19,11,5,6,2.8,1,3.21,,87.2,88.5,2.2,5,58.2,18.8,22.16,16,0,14.6,17.54,0,,19 of 31 days
+2026-12,SA01,20,16,5,11,0.43,9,0.42,,56.6,74.0,4.9,10,33.9,24.8,30.23,15,0,22.9,32.47,0,,20 of 31 days
+2026-12,SA02,20,15,1,14,0.86,5,0.76,,57.5,69.8,5.5,14,38.5,21.9,25.73,15,0,22.7,31.31,1,Frederick (reads dry),20 of 31 days
+2026-12,SA03,20,26,1,25,1.65,7,1.0,,58.2,71.0,5.9,24,40.4,16.0,21.2,15,0,16.6,27.8,1,Shawnee Muni Airport (1 rain flag),20 of 31 days
+2026-12,SA04,20,5,0,5,0.6,1,0.48,,57.2,73.4,2.0,5,32.4,,,0,,,,0,,20 of 31 days
+2026-12,SA05,20,17,4,13,0.53,11,1.08,,63.0,75.4,3.9,12,32.9,24.8,29.09,15,0,21.5,31.4,2,Breckenridge (4 cold days); Cisco (reads dry),20 of 31 days
+2026-12,SA06,20,29,4,25,0.7,22,1.79,,64.8,82.0,5.8,24,37.5,22.4,28.01,15,0,18.7,28.58,4,Dallas/Addison Arpt (reads dry); Cleburne (reads dry); Fort Worth - Spinks (reads dry); Gainesville (reads dry),20 of 31 days
+2026-12,SA07,20,24,9,15,1.3,16,2.57,,64.9,81.0,5.5,14,42.5,15.0,22.95,16,0,13.2,19.02,2,Atlanta (1 rain flag); Greenville/Majors (reads dry),20 of 31 days
+2026-12,SA08,20,13,6,7,0.1,8,0.43,,61.8,76.0,0.4,6,24.2,35.0,39.65,16,0,27.0,36.81,3,"ELEPHANT MTN WMA RAWS (1 hot day); Fabens (1 hot day, 1 cold day); Marfa (runs cold)",20 of 31 days
+2026-12,SA09,20,20,3,17,0.16,7,0.37,,62.6,75.0,2.1,17,29.7,25.0,30.57,17,0,21.2,29.89,2,"MIDLAND (4 hot days, 1 cold day); Del Rio Intl (Aut) (1 cold day)",20 of 31 days
+2026-12,SA10,20,21,8,13,0.19,10,0.66,,66.2,79.15,4.0,12,34.5,22.4,27.01,17,0,18.7,26.45,0,,20 of 31 days
+2026-12,SA11,20,50,19,31,0.27,34,1.7,,68.3,84.0,4.9,31,41.1,18.5,22.26,17,0,16.4,20.4,2,Hillsboro (1 cold day); Lago Vista (1 cold day),20 of 31 days
+2026-12,SA12,20,30,14,16,3.29,20,2.68,,66.4,83.0,3.6,16,53.3,9.6,18.82,16,0,9.5,14.64,3,"KIRBYVILLE, TX (1 rain flag); Brazos (2 cold days); Crocket (1 rain flag)",20 of 31 days
+2026-12,SA13,20,21,4,17,1.9,14,2.63,,68.3,83.0,1.6,17,56.1,8.1,14.86,17,0,10.3,16.81,0,,20 of 31 days
+2026-12,SA14,20,25,3,22,0.03,8,0.79,,70.9,85.0,3.6,22,39.2,19.2,22.86,16,0,16.7,21.77,3,"Alice Intl Airport (2 cold days); Randolph Afb (1 hot day, 1 cold day); Castroville (2 hot days, 2 cold days)",20 of 31 days
+2026-12,SA15,20,19,3,16,0.3,8,0.93,,71.8,83.0,2.1,16,55.1,10.6,15.1,17,0,11.3,15.52,1,MATAGORDA ISLAND (reads wet),20 of 31 days
+2026-12,SA16,20,10,4,6,0.13,5,0.68,,74.4,87.0,1.6,6,47.2,17.2,20.82,15,0,14.6,17.55,0,,20 of 31 days
+2026-12,SA17A,20,20,3,17,2.37,6,1.82,,59.2,71.0,6.5,15,42.0,15.8,23.03,17,0,14.4,20.22,2,Hugo (2 cold days); Tulsa/Lloyd Jones (reads dry),20 of 31 days
+2026-12,SA17B,20,31,12,19,3.04,26,2.23,,57.7,72.0,5.8,19,45.1,13.3,20.11,17,0,11.2,18.54,1,Melbourne (1 cold day),20 of 31 days
+2026-12,SA18,20,28,6,22,4.64,17,3.13,,59.9,76.0,5.9,22,47.5,12.6,21.95,16,0,10.4,15.68,8,"BLUFF CITY (1 rain flag); Arkadelphia (reads dry, 1 rain flag); Camden (1 rain flag); El Dorado/Goodwin (1 rain flag); Blytheville (reads dry, 4 rain flags); North Little Rock (1 cold day); Pine Bluff/Grider (reads dry, 2 rain flags); Searcy Muni Airport (M07) (1 rain flag)",20 of 31 days
+2026-12,SA19,20,34,7,27,5.74,15,3.25,,65.4,82.0,3.0,25,51.5,8.3,17.96,17,0,8.1,13.47,2,De Quincy (1 cold day); Sulphur (2 rain flags),20 of 31 days
+2026-12,SA20,20,6,2,4,1.81,3,2.82,,66.7,82.5,1.0,4,58.5,13.9,17.89,17,0,14.9,25.91,2,LACASSINE (1 rain flag); Abbeville (2 rain flags),20 of 31 days
+2026-12,SA21A,20,9,1,8,4.54,3,2.75,,66.9,83.0,1.5,8,56.8,0.8,4.02,15,0,1.4,6.14,2,BIG BRANCH NWR (reads dry); Reserve (reads dry),20 of 31 days
+2026-12,SA21B,20,8,4,4,4.45,6,2.58,,66.6,80.0,2.3,4,56.3,5.2,9.91,17,0,6.6,10.46,1,Pascagoula (1 cold day),20 of 31 days
+2026-12,SA21C,20,7,1,6,4.41,3,3.26,,66.1,80.6,1.4,6,56.2,7.0,11.4,15,0,7.6,10.64,1,Gulf Shores (1 hot day),20 of 31 days
+2026-12,SA22A,20,42,17,25,2.94,23,3.33,,63.3,79.0,2.8,24,53.4,7.1,13.12,16,0,7.8,11.27,5,"COVINGTON (2 rain flags); Golden Tri(Awos) (reads dry); Jackson/Hawkins Field (reads dry, 3 rain flags); Mccomb/Lewis Field (reads dry, 1 rain flag); Pine Belt Rgnl Awos (reads dry, 1 rain flag)",20 of 31 days
+2026-12,SA22B,20,3,0,3,0.0,1,3.03,,68.1,85.6,3.0,3,50.6,,,0,,,,0,,20 of 31 days
+2026-12,SA23,20,15,5,10,4.57,6,3.22,,60.0,77.0,5.3,10,51.0,8.3,16.2,17,0,8.7,14.7,0,,20 of 31 days
+2026-12,SA24,20,25,8,17,4.22,11,3.44,,57.9,77.0,5.4,17,49.9,10.1,16.7,16,0,9.5,15.23,2,Memphis - General Dewitt Spain (2 rain flags); Memphis Nas (1 cold day),20 of 31 days
+2026-12,SA25,20,39,11,28,3.56,15,3.5,,56.9,73.4,4.8,28,52.0,8.9,16.2,17,0,8.3,12.35,2,Portland (1 cold day); Dayton (1 cold day),20 of 31 days
+2026-12,SA25B,20,17,7,10,3.0,9,2.95,,55.9,71.6,3.8,10,53.0,9.1,14.48,16,0,8.9,13.0,0,,20 of 31 days
+2026-12,SA26,20,33,4,29,3.46,11,2.67,,53.7,70.65,5.2,28,57.3,8.9,15.36,16,0,8.2,15.09,8,"Georgetown (3 rain flags); Danville (1 cold day); Henderson City (1 rain flag); Capital City Airport/Frankfort (reads dry, 3 rain flags); Fort Knox/Godman (1 rain flag); Mayfield (1 cold day); Owensboro/Daviess (1 rain flag); Sturgis (4 rain flags)",20 of 31 days
+2026-12,SA27,20,22,7,15,2.34,10,3.02,,54.3,70.0,5.5,15,52.3,13.1,18.81,16,0,11.1,13.97,3,"YELLOW CREEK (runs cold, 3 hot days); Monticello (reads dry, 1 hot day, 2 rain flags); Jamestown (1 cold day)",20 of 31 days
+2026-12,SA28A,20,6,1,5,3.08,1,,,50.5,65.2,3.1,5,52.7,10.3,16.77,16,0,9.4,15.41,0,,20 of 31 days
+2026-12,SA28B,20,19,7,12,2.83,8,2.1,,52.8,70.0,4.8,12,49.8,14.4,19.0,16,0,10.4,13.89,1,GLENPED (1 cold day),20 of 31 days
+2026-12,SA29,20,32,4,28,2.4,11,2.33,,57.2,76.3,4.8,27,48.7,14.2,18.68,16,0,11.3,14.17,1,Bumpass (1 cold day),20 of 31 days
+2026-12,SA30,20,29,4,25,1.57,11,2.23,,58.2,76.0,4.7,24,49.9,9.4,13.26,16,0,8.6,11.25,1,Norfolk/Hampton Roads (1 rain flag),20 of 31 days
+2026-12,SA31A,20,25,16,9,5.3,18,2.62,,54.3,72.0,2.7,9,48.1,10.0,17.19,16,0,8.7,13.29,1,COW MOUNTAIN (1 rain flag),20 of 31 days
+2026-12,SA31B,20,7,4,3,5.33,4,,,56.2,73.4,4.2,3,49.9,9.3,16.54,16,0,9.3,13.29,0,,20 of 31 days
+2026-12,SA31C,20,9,2,7,4.09,5,2.87,,58.6,76.0,2.8,7,47.5,11.5,17.52,16,0,9.6,12.91,0,,20 of 31 days
+2026-12,SA32,20,39,11,28,2.31,18,2.13,,58.4,73.0,3.4,28,51.0,10.4,15.45,16,0,9.2,12.18,0,,20 of 31 days
+2026-12,SA33,20,23,5,18,2.19,8,1.89,,60.6,78.8,3.1,18,53.5,7.5,13.64,16,0,7.8,11.51,1,Roanoke Rapids (1 cold day),20 of 31 days
+2026-12,SA34,20,37,15,22,2.19,20,2.34,,62.0,76.0,2.6,20,55.9,5.7,10.55,16,0,6.8,10.25,6,"BUXTON (1 rain flag); Kill_Devil_Hills (runs hot); Smith_Field/Beaufort_(Asos) (reads dry); New_River_Mcas (1 hot day); Washington/Warren (1 cold day, 2 rain flags); Currituck (runs hot)",20 of 31 days
+2026-12,SA35,20,23,9,14,2.63,13,2.27,,61.7,78.0,3.6,14,50.8,9.0,14.92,16,0,8.4,11.49,0,,20 of 31 days
+2026-12,SA36,20,22,6,16,2.16,9,2.14,,63.9,81.0,3.2,16,52.4,8.6,14.39,15,0,8.2,11.57,0,,20 of 31 days
+2026-12,SA37,20,15,4,11,3.23,8,2.1,,65.1,80.6,2.6,10,59.4,5.5,9.62,16,0,6.6,10.62,0,,20 of 31 days
+2026-12,SA38,20,30,9,21,2.78,15,3.31,,60.3,78.8,4.1,20,52.1,6.4,11.44,17,0,6.9,11.01,2,ONEONTA (1 cold day); Guntersville (1 cold day),20 of 31 days
+2026-12,SA39,20,28,8,20,2.91,13,3.11,,64.3,82.0,1.3,20,54.1,5.9,10.01,17,0,7.0,9.61,4,"SANDERS HILL (1 cold day); Auburn-Opelika Apt (reads dry, 1 rain flag); Shell Ahp (1 rain flag); Troy Municipal (reads dry)",20 of 31 days
+2026-12,SA40,20,32,6,26,3.5,12,2.81,,59.9,77.5,3.5,25,51.9,9.0,14.88,16,0,9.6,13.37,3,"Lawrenceville (1 rain flag); Atlanta/Dekalb (reads dry, 1 rain flag); Marietta (reads dry, 1 rain flag)",20 of 31 days
+2026-12,SA41,20,37,13,24,3.09,16,2.59,,64.1,81.0,3.1,23,51.7,8.0,13.61,16,0,8.6,12.49,4,"COCHRAN (runs hot); DYAR PASTURE (2 rain flags); Albany Municipal (reads dry, 1 cold day, 1 rain flag); Athens Municipal (reads dry, 2 rain flags)",20 of 31 days
+2026-12,SA42,20,41,14,27,4.11,18,1.97,,67.4,82.6,3.1,24,56.5,5.4,9.65,16,0,6.5,10.34,3,BAINBRIDGE (runs hot); Baxley (1 cold day); Tifton (1 rain flag),20 of 31 days
+2026-12,SA46,20,10,5,5,3.92,6,2.07,,68.1,82.4,3.4,5,58.4,4.3,8.94,16,0,5.4,9.1,2,Ft Stewart/Wright (3 rain flags); Hunter (Aaf) (1 hot day),20 of 31 days
+2026-12,SA47,20,28,8,20,4.42,14,3.06,,67.2,81.0,0.8,20,58.0,3.1,8.94,16,0,3.9,9.24,4,"BLACKWATER FORESTRY CNTR (1 rain flag); NAVAL LIVE OAKS (runs hot, 1 rain flag); SANBORN (1 rain flag); ST. MARKS  (EAST) (1 cold day)",20 of 31 days
+2026-12,SA48,20,23,6,17,6.3,10,1.81,,70.3,84.2,1.0,16,62.3,4.1,9.3,16,0,5.0,9.7,1,Williston (1 cold day),20 of 31 days
+2026-12,SA49,20,42,7,35,4.75,21,1.56,,75.0,86.0,1.3,34,63.2,7.6,13.29,16,0,7.3,11.81,10,"Macgill Afb (2 rain flags); Patrick Afb/Cocoa B (1 hot day); Bunnell (1 rain flag); Inverness (1 cold day); Kissimmee Muni Airport/Orlando (2 rain flags); Lakeland Regional (1 hot day); Plant City (reads dry, 1 cold day); Tampa/Knight (5 rain flags); Vandenberg Airport/Tampa (2 rain flags); Valkaria (reads dry)",20 of 31 days
+2026-12,SA50,20,46,14,32,4.38,30,1.56,,80.1,86.0,2.0,30,63.9,13.2,19.73,16,0,11.8,17.0,2,Naples Municipal (1 rain flag); LOXAHATCHEE (1 rain flag),20 of 31 days
+2026-12,SA52A,20,11,5,6,1.19,5,3.35,,87.2,88.5,2.3,5,58.3,18.8,22.16,16,0,14.6,17.54,1,GUANICA (reads dry),20 of 31 days

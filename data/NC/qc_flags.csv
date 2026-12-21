@@ -6496,3 +6496,9 @@ date,station_id,name,type,psa,flag,value,neighbors,neighbor_value,note
 2026-12-19,42108,ATLAS PEAK,RAWS,NC02,hot,67.0,8,52.5,max temp much warmer than neighbors
 2026-12-19,42312,MIDDLE PEAK,RAWS,NC03A,hot,67.0,8,55.9,max temp much warmer than neighbors
 2026-12-19,43914,POVERTY,RAWS,NC03B,hot,68.0,8,57.5,max temp much warmer than neighbors
+2026-12-20,40105,SHIP MTN,RAWS,NC04,hot,80.0,8,41.6,max temp much warmer than neighbors
+2026-12-20,40247,BOLAM,RAWS,NC06,hot,57.0,8,45.0,max temp much warmer than neighbors
+2026-12-20,40512,FRIEND MTN.,RAWS,NC04,missed,0.0,8,0.72,no rain while most neighbors got rain
+2026-12-20,41304,SADDLEBACK,RAWS,NC07,missed,0.0,8,0.55,no rain while most neighbors got rain
+2026-12-20,ASOS-FOT,Fortuna,ASOS,NC01,cold,50.0,8,60.4,max temp much colder than neighbors
+2026-12-20,ASOS-TCY,Tracy,ASOS,NC03B,cold,57.2,8,66.6,max temp much colder than neighbors
