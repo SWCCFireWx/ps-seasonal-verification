@@ -1315,31 +1315,31 @@ month,psa,days,stations,raws,asos,precip_in,precip_stations,precip_normal_in,pre
 2026-11,RM26,30,37,3,34,1.06,17,1.09,106,54.7,70.7,4.7,34,51.6,17.7,24.45,30,0,17.7,27.86,3,MCKELVIE (1 hot day); Offutt Afb/Belle (2 hot days); Tekamah (1 rain flag),yes
 2026-11,RM27,30,38,7,31,0.98,18,0.42,183,59.2,72.5,2.9,29,40.7,20.4,29.42,30,0,20.3,39.52,1,Pueblo Memorial(Aw) (4 cold days),yes
 2026-11,RM28,30,54,5,49,1.36,24,1.36,88,58.4,75.1,2.3,49,48.5,15.8,21.68,30,0,16.1,25.26,4,TALLGRASS PRAIRIE (1 rain flag); Mcconnell_Afb (1 hot day); Sabetha (1 cold day); Russell (1 rain flag),yes
-2026-12,RM01,20,3,2,1,0.32,2,,,32.1,44.6,-0.7,1,50.5,5.1,8.39,17,0,0.0,0.0,0,,20 of 31 days
-2026-12,RM02,20,17,10,7,0.22,13,0.12,,37.4,48.0,2.0,5,46.1,8.6,12.84,17,0,2.2,18.27,6,"GRASS CREEK DIVIDE (runs hot); DRY CREEK (1 hot day); Cody Muni (Awos) (1 hot day); Greybull/South Big Horn Cnty Apt (runs cold); Powell (1 hot day, 1 cold day); Worland Municipal (runs cold)",20 of 31 days
-2026-12,RM03,18,3,3,0,0.21,3,,,32.1,42.0,,0,45.9,4.1,9.35,17,0,0.0,0.0,0,,20 of 31 days
-2026-12,RM04,20,13,5,8,0.15,10,0.23,,42.5,55.4,6.9,8,42.8,24.5,28.15,17,0,20.7,32.87,1,Newcastle (2 cold days),20 of 31 days
-2026-12,RM05,20,9,7,2,0.34,7,,,43.9,58.0,7.0,2,39.1,25.4,30.56,17,0,16.2,21.68,0,,20 of 31 days
-2026-12,RM06,20,5,3,2,0.31,4,0.3,,43.6,59.4,4.6,2,40.4,24.1,29.89,17,0,16.5,25.75,0,,20 of 31 days
-2026-12,RM07,20,9,3,6,0.2,5,0.23,,32.7,46.4,3.2,6,60.0,11.9,21.28,15,0,4.7,17.54,5,MUDDY CREEK (1 cold day); ANDERSON RIDGE (2 cold days); Big Piney - Marbleton (reads dry); Evanston/Burns Fld (1 cold day); Fort Bridger (1 cold day),20 of 31 days
-2026-12,RM08,20,11,6,5,0.29,10,0.32,,35.9,49.0,4.0,5,48.7,10.0,19.31,17,0,3.8,27.72,2,WIND RIVER (runs hot); Riverton (1 cold day),20 of 31 days
-2026-12,RM09,18,2,2,0,0.05,2,,,35.6,51.5,,0,49.0,16.9,24.34,17,0,14.9,39.61,1,DODGE CREEK (1 cold day),20 of 31 days
-2026-12,RM10,20,9,6,3,0.3,8,0.81,,36.3,50.0,4.9,2,51.9,13.3,22.7,17,0,6.9,20.75,1,Dixon (runs hot),20 of 31 days
-2026-12,RM11,20,15,10,5,0.58,8,,,32.0,46.0,1.9,5,49.1,4.2,9.75,17,0,0.0,0.0,3,INDEPENDENCE MOUNTAIN (1 hot day); HARBISON MEADOW (reads dry); HANGMAN (reads dry),20 of 31 days
-2026-12,RM12,20,15,7,8,0.92,9,0.22,,47.4,63.5,2.8,8,28.4,21.6,37.32,17,0,11.6,23.0,2,Fort Collins (Awos) (1 cold day); Laramie/Gen. Brees (1 cold day),20 of 31 days
-2026-12,RM13,20,8,7,1,0.58,7,,,35.4,51.0,-4.5,1,31.9,12.0,27.94,17,0,3.6,21.45,2,ESTES PARK (1 hot day); LOST PARK (2 hot days),20 of 31 days
-2026-12,RM14,20,13,7,6,0.47,11,0.38,,39.7,51.0,2.3,6,44.0,15.6,30.97,17,0,5.8,24.25,2,Montrose Co. Arpt (1 cold day); Rifle/Garfield Rgnl (1 cold day),20 of 31 days
-2026-12,RM15,20,13,8,5,0.6,8,0.54,,32.3,52.0,1.2,2,44.8,5.2,10.82,17,0,0.0,0.0,4,"GRAND MESA (reads wet, 2 hot days); Berthoud Pass (runs cold); Sunlight (runs cold); Red Cliff Pass (Cdot) (runs cold)",20 of 31 days
-2026-12,RM16,20,9,7,2,0.55,7,,,39.7,54.0,-2.4,2,36.6,12.6,30.57,17,0,4.3,20.86,0,,20 of 31 days
-2026-12,RM17,20,14,8,6,0.47,9,0.57,,33.5,47.5,-0.7,5,34.3,5.2,9.28,17,0,0.0,0.0,2,Gunnison Co. (Awos) (1 cold day); Monarch Pass (Cdot) (runs cold),20 of 31 days
-2026-12,RM18,20,16,11,5,0.54,9,,,43.3,59.0,1.2,5,29.6,13.7,26.46,17,0,6.1,25.69,3,COPPER GULCH (reads dry); Wilkerson Pass (1 hot day); Monument/Elbert (Cdot) (1 hot day),20 of 31 days
-2026-12,RM19,20,11,8,3,0.7,10,0.52,,40.8,53.0,-0.4,3,38.6,13.1,30.17,17,0,6.5,20.52,0,,20 of 31 days
-2026-12,RM20,20,6,4,2,0.34,4,,,34.3,46.0,-3.5,2,30.4,6.7,20.37,17,0,2.4,13.37,2,BIG BEAR PARK (3 hot days); Creede (2 hot days),20 of 31 days
-2026-12,RM21,20,4,1,3,0.01,2,0.23,,41.0,54.3,3.4,3,26.1,27.6,32.07,15,0,23.0,35.4,0,,20 of 31 days
-2026-12,RM22,20,7,5,2,0.22,5,,,39.1,52.0,-5.7,2,27.6,23.8,34.74,17,0,15.0,24.77,0,,20 of 31 days
-2026-12,RM23,20,33,9,24,0.17,20,0.39,,43.6,55.5,11.4,23,48.8,24.2,27.56,17,0,21.8,31.48,1,Mobridge (1 cold day),20 of 31 days
-2026-12,RM24,20,8,4,4,0.28,7,0.21,,43.6,58.5,6.0,4,48.9,21.1,26.89,17,0,17.8,31.25,1,PORCUPINE (1 hot day),20 of 31 days
-2026-12,RM25,20,33,7,26,0.59,15,0.15,,46.9,63.0,4.7,24,38.9,19.0,26.57,17,0,14.8,27.17,7,NORTH STERLING (1 cold day); Gurley (runs cold); Alliance (1 cold day); Greeley/Weld (Awos) (1 cold day); Ogallala (1 cold day); Sidney (1 cold day); Sterling (1 cold day),20 of 31 days
-2026-12,RM26,20,37,3,34,0.67,16,0.56,,48.2,62.4,9.1,34,50.3,23.4,28.99,17,0,20.4,28.56,0,,20 of 31 days
-2026-12,RM27,20,38,7,31,0.4,17,0.23,,51.8,68.0,4.9,29,36.6,25.7,31.37,17,0,21.5,29.29,3,Walsenburg (1 hot day); La Junta Municipal (1 cold day); St Francis (1 cold day),20 of 31 days
-2026-12,RM28,20,54,5,49,0.86,26,0.8,,53.9,66.0,8.1,49,45.8,16.1,22.1,15,0,15.5,24.02,1,Lyons (1 cold day),20 of 31 days
+2026-12,RM01,21,3,2,1,0.32,2,,,32.1,44.6,-0.7,1,49.6,5.1,8.39,18,0,0.0,0.0,0,,21 of 31 days
+2026-12,RM02,21,17,10,7,0.22,13,0.12,,37.7,48.0,2.3,5,44.9,8.9,14.96,18,0,3.1,18.86,6,"GRASS CREEK DIVIDE (runs hot); DRY CREEK (1 hot day); Cody Muni (Awos) (1 hot day); Greybull/South Big Horn Cnty Apt (runs cold); Powell (1 hot day, 1 cold day); Worland Municipal (runs cold)",21 of 31 days
+2026-12,RM03,19,3,3,0,0.21,3,,,32.3,42.0,,0,45.3,4.3,9.35,18,0,0.0,0.0,0,,21 of 31 days
+2026-12,RM04,21,13,5,8,0.15,10,0.24,,43.2,57.0,7.5,8,41.9,24.7,28.68,18,0,20.9,32.87,2,INDIAN BUTTE (1 cold day); Newcastle (2 cold days),21 of 31 days
+2026-12,RM05,21,9,7,2,0.34,7,,,44.6,58.0,7.8,2,38.4,25.6,30.56,18,0,16.6,24.58,0,,21 of 31 days
+2026-12,RM06,21,5,3,2,0.31,4,0.32,,44.4,60.0,5.4,2,39.6,24.7,34.51,18,0,17.1,27.04,0,,21 of 31 days
+2026-12,RM07,21,9,3,6,0.2,5,0.24,,33.1,46.4,3.6,6,59.1,12.0,21.28,16,0,5.1,17.54,5,MUDDY CREEK (1 cold day); ANDERSON RIDGE (2 cold days); Big Piney - Marbleton (reads dry); Evanston/Burns Fld (1 cold day); Fort Bridger (1 cold day),21 of 31 days
+2026-12,RM08,21,11,6,5,0.29,10,0.33,,36.2,49.0,4.6,5,47.8,10.3,19.31,18,0,5.0,27.72,2,WIND RIVER (runs hot); Riverton (1 cold day),21 of 31 days
+2026-12,RM09,19,2,2,0,0.05,2,,,36.4,51.5,,0,47.6,17.3,24.59,18,0,16.3,40.36,1,DODGE CREEK (1 cold day),21 of 31 days
+2026-12,RM10,21,9,6,3,0.3,8,0.86,,36.7,50.0,5.5,2,51.1,13.5,22.7,18,0,7.2,20.75,1,Dixon (runs hot),21 of 31 days
+2026-12,RM11,21,15,10,5,0.58,8,,,32.4,46.0,2.6,5,48.4,4.4,9.75,18,0,0.0,0.0,3,INDEPENDENCE MOUNTAIN (1 hot day); HARBISON MEADOW (reads dry); HANGMAN (reads dry),21 of 31 days
+2026-12,RM12,21,15,7,8,0.92,9,0.23,,48.1,63.5,3.6,8,27.7,21.8,37.32,18,0,12.8,33.05,3,POLE MT (1 cold day); Fort Collins (Awos) (1 cold day); Laramie/Gen. Brees (1 cold day),21 of 31 days
+2026-12,RM13,21,8,7,1,0.58,7,,,36.0,51.0,-4.0,1,31.4,11.9,27.94,18,0,4.2,21.45,2,ESTES PARK (1 hot day); LOST PARK (2 hot days),21 of 31 days
+2026-12,RM14,21,13,7,6,0.47,11,0.4,,40.1,51.0,3.0,6,43.2,16.1,30.97,18,0,6.8,24.25,2,Montrose Co. Arpt (1 cold day); Rifle/Garfield Rgnl (1 cold day),21 of 31 days
+2026-12,RM15,21,13,8,5,0.6,8,0.57,,32.9,52.0,1.9,2,44.0,5.3,10.82,18,0,0.0,0.0,4,"GRAND MESA (reads wet, 2 hot days); Berthoud Pass (runs cold); Sunlight (runs cold); Red Cliff Pass (Cdot) (runs cold)",21 of 31 days
+2026-12,RM16,21,9,7,2,0.55,7,,,40.0,54.0,-1.9,2,36.0,13.2,30.57,18,0,5.3,23.52,0,,21 of 31 days
+2026-12,RM17,21,14,8,6,0.47,9,0.6,,33.9,47.5,-0.3,5,34.0,5.3,9.28,18,0,0.1,1.93,2,Gunnison Co. (Awos) (1 cold day); Monarch Pass (Cdot) (runs cold),21 of 31 days
+2026-12,RM18,21,16,11,5,0.54,9,,,43.9,59.0,1.9,5,29.0,14.5,29.12,18,0,7.5,30.89,3,COPPER GULCH (reads dry); Wilkerson Pass (1 hot day); Monument/Elbert (Cdot) (1 hot day),21 of 31 days
+2026-12,RM19,21,11,8,3,0.7,10,0.55,,41.1,53.0,0.1,3,38.1,14.0,30.17,18,0,7.4,22.66,0,,21 of 31 days
+2026-12,RM20,21,6,4,2,0.34,4,,,34.6,46.0,-3.3,2,30.4,6.9,20.37,18,0,2.8,13.37,2,BIG BEAR PARK (3 hot days); Creede (2 hot days),21 of 31 days
+2026-12,RM21,21,4,1,3,0.01,2,0.24,,41.6,54.3,4.0,3,25.7,28.3,38.87,16,0,24.0,39.98,0,,21 of 31 days
+2026-12,RM22,21,7,5,2,0.22,5,,,39.6,52.0,-5.2,2,27.0,24.0,34.74,18,0,16.0,33.9,0,,21 of 31 days
+2026-12,RM23,21,33,9,24,0.17,20,0.41,,43.4,55.5,11.5,23,48.5,24.3,27.56,18,0,22.3,31.48,1,Mobridge (1 cold day),21 of 31 days
+2026-12,RM24,21,8,4,4,0.28,7,0.23,,44.5,63.0,7.0,4,47.6,21.6,30.77,18,0,18.5,31.25,1,PORCUPINE (1 hot day),21 of 31 days
+2026-12,RM25,21,33,7,26,0.59,15,0.15,,47.8,66.5,5.6,24,37.7,19.5,29.34,18,0,15.9,34.71,8,NORTH STERLING (1 cold day); Gurley (runs cold); Alliance (1 cold day); Grant (1 cold day); Greeley/Weld (Awos) (1 cold day); Ogallala (2 cold days); Sidney (1 cold day); Sterling (1 cold day),21 of 31 days
+2026-12,RM26,21,37,3,34,0.67,16,0.59,,48.7,62.4,9.7,34,50.1,23.6,28.99,18,0,20.4,28.56,1,MCKELVIE (1 hot day),21 of 31 days
+2026-12,RM27,21,38,7,31,0.4,17,0.24,,52.8,73.0,6.0,29,35.4,26.1,32.93,18,0,22.4,37.74,3,Walsenburg (1 hot day); La Junta Municipal (1 cold day); St Francis (1 cold day),21 of 31 days
+2026-12,RM28,21,54,5,49,0.86,26,0.84,,54.4,66.0,8.7,49,45.9,16.4,22.1,16,0,15.8,24.02,1,Lyons (1 cold day),21 of 31 days
