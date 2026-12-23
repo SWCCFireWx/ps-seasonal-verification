@@ -18898,10 +18898,31 @@ date,station_id,name,type,psa,flag,value,neighbors,neighbor_value,note
 2026-12-20,ASOS-TPF,Tampa/Knight,ASOS,SA49,bad_rain,50.0,0,,impossible rain total
 2026-12-21,11401,ONEONTA,RAWS,SA38,cold,50.0,8,60.2,max temp much colder than neighbors
 2026-12-21,159801,YELLOW CREEK,RAWS,SA27,cold,49.0,8,58.3,max temp much colder than neighbors
-2026-12-21,419202,MIDLAND,RAWS,SA09,cold,63.0,6,74.3,max temp much colder than neighbors
+2026-12-21,419202,MIDLAND,RAWS,SA09,cold,63.0,6,74.2,max temp much colder than neighbors
 2026-12-21,55522208,BAINBRIDGE,RAWS,SA42,hot,66.0,8,56.7,max temp much warmer than neighbors
 2026-12-21,55522240,COCHRAN,RAWS,SA41,hot,66.0,8,56.5,max temp much warmer than neighbors
-2026-12-21,ASOS-BKS,Falfurrias/Brooks County Airport,ASOS,SA16,hot,79.0,7,67.5,max temp much warmer than neighbors
+2026-12-21,80202,NAVAL LIVE OAKS,RAWS,SA47,hot,81.0,8,65.8,max temp much warmer than neighbors
+2026-12-21,ASOS-BKS,Falfurrias/Brooks County Airport,ASOS,SA16,hot,79.0,8,67.1,max temp much warmer than neighbors
 2026-12-21,ASOS-FFA,Kill_Devil_Hills,ASOS,SA34,hot,78.0,8,62.5,max temp much warmer than neighbors
+2026-12-21,ASOS-MRF,Marfa,ASOS,SA08,cold,36.0,4,70.7,max temp much colder than neighbors
 2026-12-21,ASOS-ONX,Currituck,ASOS,SA34,hot,78.6,8,62.3,max temp much warmer than neighbors
 2026-12-21,ASOS-TPF,Tampa/Knight,ASOS,SA49,bad_rain,50.0,0,,impossible rain total
+2026-12-22,159801,YELLOW CREEK,RAWS,SA27,cold,53.0,8,64.7,max temp much colder than neighbors
+2026-12-22,400201,FCRG36,RAWS,SA24,hot,85.0,8,66.9,max temp much warmer than neighbors
+2026-12-22,419202,MIDLAND,RAWS,SA09,hot,84.0,6,70.9,max temp much warmer than neighbors
+2026-12-22,55522240,COCHRAN,RAWS,SA41,hot,68.0,8,59.8,max temp much warmer than neighbors
+2026-12-22,80202,NAVAL LIVE OAKS,RAWS,SA47,hot,81.0,8,69.0,max temp much warmer than neighbors
+2026-12-22,ASOS-AQV,Peason Ridge - Ft Polk,ASOS,SA19,missed,0.0,8,1.26,no rain while most neighbors got rain
+2026-12-22,ASOS-DJT,West Palm Beach,ASOS,SA50,wet,1.92,5,0.22,far more rain than any neighbor
+2026-12-22,ASOS-DLF,Laughlin Afb,ASOS,SA09,cold,59.0,4,72.7,max temp much colder than neighbors
+2026-12-22,ASOS-FFA,Kill_Devil_Hills,ASOS,SA34,hot,78.0,8,67.5,max temp much warmer than neighbors
+2026-12-22,ASOS-HSA,Bay_St._Louis,ASOS,SA21B,cold,59.0,8,70.1,max temp much colder than neighbors
+2026-12-22,ASOS-NBG,New Orleans Nas,ASOS,SA21A,missed,0.0,6,1.35,no rain while most neighbors got rain
+2026-12-22,ASOS-NBT,Piney Island,ASOS,SA34,cold,59.0,8,67.5,max temp much colder than neighbors
+2026-12-22,ASOS-ONX,Currituck,ASOS,SA34,hot,78.6,8,65.0,max temp much warmer than neighbors
+2026-12-22,ASOS-PBF,Pine Bluff/Grider,ASOS,SA18,missed,0.0,6,0.57,no rain while most neighbors got rain
+2026-12-22,ASOS-SGR,Houston/Hull Field,ASOS,SA13,cold,66.0,8,76.2,max temp much colder than neighbors
+2026-12-22,ASOS-SJS,Big Sandy,ASOS,SA27,cold,59.0,8,68.4,max temp much colder than neighbors
+2026-12-22,ASOS-T89,Castroville,ASOS,SA14,hot,78.8,8,70.6,max temp much warmer than neighbors
+2026-12-22,ASOS-TJNR,Naval Station Roosevelt Roads,ASOS,SA52A,cold,76.0,4,89.3,max temp much colder than neighbors
+2026-12-22,ASOS-TPF,Tampa/Knight,ASOS,SA49,bad_rain,50.0,0,,impossible rain total
