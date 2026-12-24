@@ -5905,6 +5905,22 @@ date,station_id,name,type,psa,flag,value,neighbors,neighbor_value,note
 2026-12-21,ASOS-PANA,Napakiak,ASOS,AK08,cold,2.0,4,30.8,max temp much colder than neighbors
 2026-12-21,ASOS-PARS,Russian Mission,ASOS,AK07,cold,10.0,3,20.4,max temp much colder than neighbors
 2026-12-21,ASOS-PPIT,Nunapitchuk,ASOS,AK08,cold,12.0,4,30.8,max temp much colder than neighbors
-2026-12-22,ASOS-PADM,Marshall,ASOS,AK07,hot,27.0,3,15.7,max temp much warmer than neighbors
-2026-12-22,ASOS-PANN,Nenana/Mun. (Asos),ASOS,AK01W,hot,15.0,3,5.5,max temp much warmer than neighbors
-2026-12-22,ASOS-PATO,Portage Glacier Center (Asos),ASOS,AK14,hot,38.0,7,27.1,max temp much warmer than neighbors
+2026-12-22,500220,SHAKTOOLIK RIVER,RAWS,AK06,hot,18.0,3,10.0,max temp much warmer than neighbors
+2026-12-22,500420,VUNZIK LAKE,RAWS,AK02,hot,-16.0,3,-25.2,max temp much warmer than neighbors
+2026-12-22,500505,REINDEER RIVER,RAWS,AK08,hot,25.0,5,15.5,max temp much warmer than neighbors
+2026-12-22,500721,CHATANIKA,RAWS,AK01W,hot,16.0,8,0.3,max temp much warmer than neighbors
+2026-12-22,500740,CARIBOU PEAK,RAWS,AK01W,hot,17.0,8,-4.7,max temp much warmer than neighbors
+2026-12-22,500756,STUART CREEK,RAWS,AK01W,hot,18.0,8,-0.6,max temp much warmer than neighbors
+2026-12-22,500760,BRIGADIER,RAWS,AK01W,hot,10.0,8,-2.7,max temp much warmer than neighbors
+2026-12-22,500761,LYNX,RAWS,AK01W,hot,15.0,8,-2.7,max temp much warmer than neighbors
+2026-12-22,500942,RABBIT CREEK,RAWS,AK13,hot,35.0,8,22.2,max temp much warmer than neighbors
+2026-12-22,ASOS-PADM,Marshall,ASOS,AK07,hot,27.0,4,15.8,max temp much warmer than neighbors
+2026-12-22,ASOS-PARS,Russian Mission,ASOS,AK07,cold,16.0,3,27.2,max temp much colder than neighbors
+2026-12-22,ASOS-PATO,Portage Glacier Center (Asos),ASOS,AK14,wet,2.55,8,0.56,far more rain than any neighbor
+2026-12-23,500418,BEAVER (WBQ),RAWS,AK02,cold,-2.0,3,12.0,max temp much colder than neighbors
+2026-12-23,500721,CHATANIKA,RAWS,AK01W,hot,22.0,7,7.2,max temp much warmer than neighbors
+2026-12-23,500749,TOK RIVER VALLEY,RAWS,AK01E,hot,9.0,3,-1.9,max temp much warmer than neighbors
+2026-12-23,500756,STUART CREEK,RAWS,AK01W,hot,32.0,8,10.0,max temp much warmer than neighbors
+2026-12-23,500761,LYNX,RAWS,AK01W,hot,30.0,8,7.9,max temp much warmer than neighbors
+2026-12-23,ASOS-PAKU,Kuparuk Airport,ASOS,AK00,hot,28.4,3,-0.5,max temp much warmer than neighbors
+2026-12-23,ASOS-PAVE,Venetie,ASOS,AK02,hot,21.0,3,11.8,max temp much warmer than neighbors
