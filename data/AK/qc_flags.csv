@@ -5917,10 +5917,20 @@ date,station_id,name,type,psa,flag,value,neighbors,neighbor_value,note
 2026-12-22,ASOS-PADM,Marshall,ASOS,AK07,hot,27.0,4,15.8,max temp much warmer than neighbors
 2026-12-22,ASOS-PARS,Russian Mission,ASOS,AK07,cold,16.0,3,27.2,max temp much colder than neighbors
 2026-12-22,ASOS-PATO,Portage Glacier Center (Asos),ASOS,AK14,wet,2.55,8,0.56,far more rain than any neighbor
-2026-12-23,500418,BEAVER (WBQ),RAWS,AK02,cold,-2.0,3,12.0,max temp much colder than neighbors
+2026-12-23,500418,BEAVER (WBQ),RAWS,AK02,cold,-2.0,3,11.9,max temp much colder than neighbors
 2026-12-23,500721,CHATANIKA,RAWS,AK01W,hot,22.0,7,7.2,max temp much warmer than neighbors
 2026-12-23,500749,TOK RIVER VALLEY,RAWS,AK01E,hot,9.0,3,-1.9,max temp much warmer than neighbors
 2026-12-23,500756,STUART CREEK,RAWS,AK01W,hot,32.0,8,10.0,max temp much warmer than neighbors
 2026-12-23,500761,LYNX,RAWS,AK01W,hot,30.0,8,7.9,max temp much warmer than neighbors
 2026-12-23,ASOS-PAKU,Kuparuk Airport,ASOS,AK00,hot,28.4,3,-0.5,max temp much warmer than neighbors
-2026-12-23,ASOS-PAVE,Venetie,ASOS,AK02,hot,21.0,3,11.8,max temp much warmer than neighbors
+2026-12-23,ASOS-PAVE,Venetie,ASOS,AK02,hot,21.0,3,11.7,max temp much warmer than neighbors
+2026-12-24,500420,VUNZIK LAKE,RAWS,AK02,hot,16.0,4,6.9,max temp much warmer than neighbors
+2026-12-24,500721,CHATANIKA,RAWS,AK01W,hot,20.0,6,2.0,max temp much warmer than neighbors
+2026-12-24,500742,ANGEL CREEK,RAWS,AK01W,hot,17.0,7,6.7,max temp much warmer than neighbors
+2026-12-24,500746,GOLD KING,RAWS,AK01W,hot,21.0,8,3.1,max temp much warmer than neighbors
+2026-12-24,500748,GEORGE CREEK RAWS,RAWS,AK01W,cold,19.0,6,35.3,max temp much colder than neighbors
+2026-12-24,500756,STUART CREEK,RAWS,AK01W,hot,33.0,8,4.6,max temp much warmer than neighbors
+2026-12-24,500760,BRIGADIER,RAWS,AK01W,hot,29.0,8,2.4,max temp much warmer than neighbors
+2026-12-24,500761,LYNX,RAWS,AK01W,hot,20.0,8,1.6,max temp much warmer than neighbors
+2026-12-24,500949,CHISTOCHINA,RAWS,AK12,cold,7.0,3,23.5,max temp much colder than neighbors
+2026-12-24,ASOS-PAVE,Venetie,ASOS,AK02,hot,21.0,3,6.7,max temp much warmer than neighbors

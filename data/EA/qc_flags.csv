@@ -10660,3 +10660,18 @@ date,station_id,name,type,psa,flag,value,neighbors,neighbor_value,note
 2026-12-23,ASOS-SCH,Schenectady Airport,ASOS,EA20,cold,46.4,8,57.3,max temp much colder than neighbors
 2026-12-23,ASOS-VER,Booneville,ASOS,EA09,hot,97.7,8,54.0,max temp much warmer than neighbors
 2026-12-23,ASOS-VSF,Springfield/Hartnes,ASOS,EA21,cold,34.0,8,49.7,max temp much colder than neighbors
+2026-12-24,ASOS-ADC,Wadena Muni,ASOS,EA02,hot,37.4,8,13.3,max temp much warmer than neighbors
+2026-12-24,ASOS-BHB,Bar Habor,ASOS,EA22,missed,0.0,4,1.69,no rain while most neighbors got rain
+2026-12-24,ASOS-DSM,Des Moines,ASOS,EA09,rain_alone,0.57,4,0.0,rain no neighbor saw
+2026-12-24,ASOS-DXX,Madison,ASOS,EA02,hot,30.2,8,21.6,max temp much warmer than neighbors
+2026-12-24,ASOS-ESN,Easton,ASOS,EA24,missed,0.0,8,1.5,no rain while most neighbors got rain
+2026-12-24,ASOS-FSE,Fosston,ASOS,EA01,hot,30.2,8,13.4,max temp much warmer than neighbors
+2026-12-24,ASOS-INL,International Falls,ASOS,EA01,rain_alone,1.49,3,0.0,rain no neighbor saw
+2026-12-24,ASOS-ITH,Ithaca,ASOS,EA18,missed,0.0,7,0.67,no rain while most neighbors got rain
+2026-12-24,ASOS-LCI,Laconia,ASOS,EA22,missed,0.0,8,1.73,no rain while most neighbors got rain
+2026-12-24,ASOS-MTW,Manitowac Muni,ASOS,EA05,hot,36.0,6,27.9,max temp much warmer than neighbors
+2026-12-24,ASOS-MZZ,Marion,ASOS,EA11,hot,70.0,8,38.0,max temp much warmer than neighbors
+2026-12-24,ASOS-RID,Richmond,ASOS,EA15,cold,42.8,8,52.4,max temp much colder than neighbors
+2026-12-24,ASOS-SHL,Sheldon,ASOS,EA02,cold,10.4,6,24.5,max temp much colder than neighbors
+2026-12-24,ASOS-VAY,South Jersey Regional Airport,ASOS,EA24,missed,0.0,8,2.82,no rain while most neighbors got rain
+2026-12-24,ASOS-VER,Booneville,ASOS,EA09,hot,97.7,8,32.9,max temp much warmer than neighbors
