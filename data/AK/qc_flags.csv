@@ -5934,3 +5934,6 @@ date,station_id,name,type,psa,flag,value,neighbors,neighbor_value,note
 2026-12-24,500761,LYNX,RAWS,AK01W,hot,20.0,8,1.6,max temp much warmer than neighbors
 2026-12-24,500949,CHISTOCHINA,RAWS,AK12,cold,7.0,3,23.5,max temp much colder than neighbors
 2026-12-24,ASOS-PAVE,Venetie,ASOS,AK02,hot,21.0,3,6.7,max temp much warmer than neighbors
+2026-12-25,ASOS-PATO,Portage Glacier Center (Asos),ASOS,AK14,hot,38.0,7,23.8,max temp much warmer than neighbors
+2026-12-25,ASOS-PATO,Portage Glacier Center (Asos),ASOS,AK14,rain_alone,0.65,3,0.05,rain no neighbor saw
+2026-12-25,ASOS-PAWS,Wasilla New Arpt,ASOS,AK13,hot,32.0,7,22.8,max temp much warmer than neighbors
